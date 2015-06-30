@@ -1,6 +1,6 @@
 Teaser is controlled using YAML configuration files. In the configuration file, the data sets, mappers and parameter settings are defined, and the evaluation process can be adapted.
 
-# Example Configuration:
+## Example Configuration: Defining and testing a dataset
 ```
 include:
   - teaser_base
