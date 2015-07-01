@@ -19,7 +19,7 @@ include:
 This will import the mappers and simulation methods as described in the Teaser publication.
 
 ## Example Configuration: Defining a data set
-This example shows how to create a customized data set. When Teaser is called using this configuration file, it will automatically simulate reads, evaluate mappers and generate a report.
+This example shows how to create a customized data set. Given this configuration, Teaser will automatically simulate reads, evaluate mappers and generate a report.
 ```
 include:
   - teaser_base
