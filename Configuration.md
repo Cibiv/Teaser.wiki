@@ -2,6 +2,13 @@ Teaser is controlled using YAML configuration files. In the configuration file, 
 
 This page gives few examples for configuration files. For the full list of parameters, see:
 
+## Running Teaser
+To run Teaser, use the name of the configuration file as command-line parameter:
+
+```teaser my_configuration.yaml```
+
+We recommend placing configuration files in the `setups` directory in the Teaser root folder.
+
 ## Basic Configuration
 ```
 include:
@@ -25,10 +32,3 @@ teaser:
        mutation_rate: 0.05
        mutation_indel_frac: 0.02
 ```
-
-## Running Teaser
-To run Teaser, use the name of the configuration file as command-line parameter:
-
-```teaser my_configuration.yaml```
-
-Note: The configuration file must 
