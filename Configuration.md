@@ -1,17 +1,34 @@
-Teaser is controlled using YAML configuration files. In the configuration file, the data sets, mappers and parameter settings are defined, and the evaluation process can be adapted.
+Teaser is controlled using YAML configuration files. In the configuration file, the data sets, mappers and parameter settings are defined, and the evaluation process can be adapted.  
 
-## Example Configuration: Defining and testing a dataset
+This page gives few examples for configuration files. For the full list of parameters, see:
+
+## Basic Configuration
+```
+include:
+  - teaser_base
+```
+
+## Example Configuration: Defining a data set
+This example shows how to create a customized data set. When Teaser is called using this configuration file, it will automatically simulate reads, evaluate mappers and generate a report.
 ```
 include:
   - teaser_base
 
 teaser:
   tests:
-    dros_mason:
-       reference: /scratch/mate/refs/d_melanogaster.fasta
+    my_dros_dataset:
+       reference: /path/to/reference_genome/d_melanogaster.fasta
        platform: illumina
-       read_length: 60
-       snp_rate: 0.05
-       sampling:
-          ratio: 0.01
+       simulator: mason
+       paired: No
+       read_length: 150
+       mutation_rate: 0.05
+       mutation_indel_frac: 0.02
 ```
+
+## Running Teaser
+To run Teaser, use the name of the configuration file as command-line parameter:
+
+```teaser my_configuration.yaml```
+
+Note: The configuration file must 
