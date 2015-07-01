@@ -10,10 +10,13 @@ To run Teaser, use the name of the configuration file as command-line parameter:
 We recommend placing configuration files in the `setups` directory in the Teaser root folder.
 
 ## Basic Configuration
+For new users, we recommend adopting the basic Teaser configuration by adding the following two lines to the beginning of the configuration file:
 ```
 include:
   - teaser_base
 ```
+
+This will import the mappers and simulation methods as described in the Teaser publication.
 
 ## Example Configuration: Defining a data set
 This example shows how to create a customized data set. When Teaser is called using this configuration file, it will automatically simulate reads, evaluate mappers and generate a report.
