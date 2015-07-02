@@ -1,7 +1,7 @@
-##   Preconfigured Mappers
+##   Pre-configured Mappers
 The following list includes the names and Teaser IDs of pre-configured (some of which also pre-installed) Mappers. The Teaser ID of each mapper is used to refer to it in configuration files.
 
-### Pre-Installed
+### Pre-configured and Pre-Installed
 The following mappers are preconfigured and automatically installed alongside Teaser:
 
 Mapper Name   | Teaser ID
