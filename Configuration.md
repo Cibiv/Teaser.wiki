@@ -22,7 +22,7 @@ This will import the mappers and simulation methods as described in the Teaser p
 This example shows how to create a customized data set. Given this configuration, Teaser will automatically simulate reads, evaluate mappers and generate a report.
 ```
 include:
-  - teaser_base
+  - base_teaser
 
 teaser:
   tests:
