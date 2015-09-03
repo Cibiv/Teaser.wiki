@@ -5,7 +5,7 @@ This page gives a few examples for configuration files. For the full list of par
 ## Running Teaser
 To run Teaser, use the name of the configuration file as command-line parameter:
 
-```teaser my_configuration.yaml```
+```./teaser.py my_configuration.yaml```
 
 We recommend placing configuration files in the `setups` directory in the Teaser main directory.
 
@@ -13,7 +13,7 @@ We recommend placing configuration files in the `setups` directory in the Teaser
 For new users, we recommend adopting the basic Teaser configuration by adding the following two lines to the beginning of the configuration file:
 ```
 include:
-  - teaser_base
+  - base_teaser
 ```
 
 This will import the mappers and simulation methods as described in the Teaser publication.
