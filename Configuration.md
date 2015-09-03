@@ -8,6 +8,8 @@ To run Teaser, use the name of the configuration file as command-line parameter:
 ```./teaser.py my_configuration.yaml```
 
 We recommend placing configuration files in the `Teaser/setups` directory.
+Teaser will by default place results in the `Teaser/reports` directory.
+Simulated read data and intermediate files are placed in the `Teaser/tests_generated` directory.
 
 ## Basic Configuration
 For new users, we recommend adopting the basic Teaser configuration by adding the following two lines to the beginning of the configuration file:
