@@ -63,13 +63,14 @@ teaser:
        title: Drosophila Illumina
        paired: Yes
        read_length: 150
+       insert_size: 300
 
        mutation_rate: 0.1
        mutation_indel_frac: 0.5
        mutation_indel_avg_len: 10
 
        sampling:
-          enable: Yes
+          enable: Yes #Change to No to simulate from the original genome without subsampling
           ratio: 0.01 #Overwrite the subsampling ratio to one percent of the genome size
        
     dros_ion:
