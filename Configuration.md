@@ -1,6 +1,6 @@
 Teaser is controlled using YAML configuration files. In the configuration file, the data sets, mappers and parameter settings are defined, and the evaluation process can be adapted.  
 
-This page gives a few examples for configuration files. For the full list of parameters, see:
+This page gives a few examples for configuration files.
 
 ## Running Teaser
 To run Teaser, use the name of the configuration file as command-line parameter:
