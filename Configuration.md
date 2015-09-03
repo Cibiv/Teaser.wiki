@@ -34,4 +34,8 @@ teaser:
        read_length: 150
        mutation_rate: 0.05
        mutation_indel_frac: 0.02
+
+report:
+   directory: reports
+   name: my_dros_report
 ```
