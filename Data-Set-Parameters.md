@@ -17,11 +17,13 @@ mutation_indel_avg_len | 1         | Average length for indels in base pairs
 error_rate_mult | 1                | Multiplier for overall sequencing error rate
 
 ##Sampling
+Prior to simulation, Teaser by default samples a number of small regions from the reference genome. For most use cases it is sufficient to rely on the default values for this subsampling process.
+
 Parameter       | Default          | Description
 ----------------|------------------|---------------------------------
 enable          | Yes              | Should the reference genome be subsampled for simulation
 ratio           | (Calculated)     | Fraction of the original reference to sample
-region_len_multiplier | 10         | Region len is calculated by multiplying this value with the read length, or insert size
+region_len_multiplier | 10         | Region length is calculated by multiplying this value with the read length / insert size
 region_pad      | (Calculated)     | Padding to add between subsampled regions (defaults to 2 x read length / insert size)
 region_len      | (Calculated)     | Set to manually override the subsampling region length
 
