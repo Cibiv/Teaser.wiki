@@ -1,18 +1,20 @@
 Teaser is controlled using YAML configuration files. In the configuration file, the data sets, mappers and parameter settings are defined, and the evaluation process can be adapted. The Teaser web interface provides a graphical interface for the creation of these configuration files. 
 
-This page gives a few examples for configuration files and descriptions for the available sections and fields.
+This page shows how to run Teaser from the command line and gives an introduction and examples for configuration files. 
 
 ## Running Teaser
-To run Teaser, use the name of the configuration file as command-line parameter:
+To run Teaser, use the name of a configuration file as command-line parameter:
 
 ```./teaser.py my_configuration.yaml```
 
 We recommend placing configuration files in the `Teaser/setups` directory.
+
 Teaser will by default place results in the `Teaser/reports` directory.
-Simulated read data and intermediate files are placed in the `Teaser/tests_generated` directory.
+
+Teaserr will by default place simulated read data and intermediate files in the `Teaser/tests_generated` directory.
 
 ## Example: Defining a Simple Data Set
-This example shows a configuration file for testing a simulated data set. Given this configuration, Teaser will automatically simulate reads, evaluate mappers and generate a report. For details on how to define and import simulated or real data sets, see [[Defining and Importing Data Sets]]. Further, the [[Data Set Parameters]] page contains a list of parameters for the built-in simulation provided by Teaser.
+This example shows a configuration file for benchmarking a simulated data set. Given this configuration, Teaser will automatically simulate reads, evaluate mappers and generate a report. For details on how to define and import simulated or real data sets, see [[Defining and Importing Data Sets]]. Further, the [[Data Set Parameters]] page contains a list of parameters for the built-in simulation provided by Teaser.
 ```
 include:
   - base_teaser.yaml
@@ -35,5 +37,9 @@ While most aspects of Teaser are controlled through the configuration file, ther
 
 Parameter | Description
 ----------| -----------
+-m        | Comma-separated list of read mappers to test (overwrites configuration ``test_mappers`` field)
+-p        | Comma-separated list of parameter sets to test (overwrites configuration ``test_parameters`` field)
+-lm       | List available read mappers and exit
+-lp       | List available parameter sets and exit
 -fg       | Override existing data sets. Used to apply changes to an already existing data set
 -fr       | Force running all mappers for all data sets, even if cached results exist
