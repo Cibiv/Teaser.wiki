@@ -1,4 +1,4 @@
-Teaser is controlled using YAML configuration files. In the configuration file, the data sets, mappers and parameter settings are defined, and the evaluation process can be adapted. The Teaser web interface provides a graphical interface for the creation of these configuration files.
+Teaser is controlled using YAML configuration files. In the configuration file, the data sets, mappers and parameter settings are defined, and the evaluation process can be adapted. The Teaser web interface provides a graphical interface for the creation of these configuration files. 
 
 This page gives a few examples for configuration files and descriptions for the available sections and fields.
 
@@ -10,6 +10,14 @@ To run Teaser, use the name of the configuration file as command-line parameter:
 We recommend placing configuration files in the `Teaser/setups` directory.
 Teaser will by default place results in the `Teaser/reports` directory.
 Simulated read data and intermediate files are placed in the `Teaser/tests_generated` directory.
+
+## Command-Line Parameters
+While most aspects of Teaser are controlled through the configuration file, there is a number of useful command-line parameters:
+
+Parameter | Description
+----------| -----------
+-fg       | Override existing data sets. Used to apply changes to an already existing data set
+-fr       | Force running all mappers for all data sets, even if cached results exist
 
 ## Basic Configuration
 For new users, we recommend adopting the basic Teaser configuration by adding the following two lines to the beginning of the configuration file:
