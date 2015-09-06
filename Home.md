@@ -9,4 +9,4 @@ The current version of Teaser includes the following features:
 
 For getting started with Teaser, we recommend reading the tips on the main page at https://github.com/Cibiv/Teaser .
 
-To get started using the command-line version of Teaser see [[Configuration]].
+To get started using the command-line version of Teaser see [[Command Line]].
