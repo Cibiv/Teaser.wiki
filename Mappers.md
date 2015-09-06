@@ -3,7 +3,7 @@ Teaser comes with a number of [[pre-installed|Preconfigured Mappers]] and [[pre-
 ##Adding existing Mapper Definitions to Teaser
 Individual mapper definitions should be stored in YAML files with names matching the pattern ``mapper_x.yaml``, ``x`` being a short descriptive name. In order to add a mapper definition file to Teaser, simply copy the file into the ``Teaser/setups`` directory.
 
-Please note that the executable for the mapper should be placed in the `Teaser/software` directory. Ideally, the provider of the mapper defintion file will also include the respective executable file / build instructions.
+Please note that the executable for the mapper must be manually placed in the `Teaser/software` directory. Ideally, the provider of the mapper definition file will also include the respective executable file / build instructions.
 
 ##Benchmarking Mappers: Web Interface
 To benchmark individual mappers using the Teaser web interface, simply choose them from the dropdown list in the "Evaluation" step. Please note that the web interface must be restarted in order for newly added mappers to appear.
