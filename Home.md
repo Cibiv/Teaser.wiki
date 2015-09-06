@@ -1,18 +1,7 @@
-Welcome to the Teaser Wiki!
+Welcome to the Teaser Wiki! This page serves an entry point for finding documentation for the various features of Teaser.
 
-# Introduction
-
-The current version of Teaser includes the following features:
-* Configurable simulation of data sets, importing custom simulated data sets and real data
-* Benchmarking different mappers
-* Benchmarking mappers for different parameter sets
-
-For getting started with Teaser, we recommend reading the tips on the [main page](https://github.com/Cibiv/Teaser).
-
-To get started using the command-line version of Teaser see [[Command Line]].
-
-For details on how to define simulated and real data sets see [[Defining Data Sets]].
-
-For information on how to create, install and use parameter sets see [[Parameter Sets]].
-
-For details on how to add support for different mappers see [[Mappers]].
+* For getting started with Teaser, we recommend reading the tips on the [Main Page](https://github.com/Cibiv/Teaser).
+* To get started using the command-line version of Teaser see [[Command Line]].
+* For details on how to define simulated and real data sets see [[Defining Data Sets]].
+* For information on how to create, install and use parameter sets see [[Parameter Sets]].
+* For details on how to add support for different mappers see [[Mappers]].
