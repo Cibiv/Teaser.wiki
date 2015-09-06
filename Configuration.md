@@ -24,25 +24,20 @@ report:
 This will import the mappers and simulation methods as described in the Teaser publication.
 
 ## Example Configuration: Defining a data set
-This example shows how to create a customized data set. Given this configuration, Teaser will automatically simulate reads, evaluate mappers and generate a report.
+This example shows how to create a configuration for testing a simulated data set. Given this configuration, Teaser will automatically simulate reads, evaluate mappers and generate a report.
 ```
 include:
-  - base_teaser
+  - base_teaser.yaml
 
 teaser:
-  tests:
-    my_dros_dataset:
-       reference: /path/to/reference_genome/d_melanogaster.fasta
-       platform: illumina
-       simulator: mason
-       paired: No
-       read_length: 150
-       mutation_rate: 0.05
-       mutation_indel_frac: 0.02
+   tests:
+      ecoli_test:
+         reference: E_coli.fasta
 
-report:
-   directory: reports
-   name: my_dros_report
+evaluation:
+   pos_threshold: 10
+
+report: {name: example_ecoli}
 ```
 
 ## Example Configuration: Advanced data set definition, adding new mappers and parameter sets, controlling evaluation
