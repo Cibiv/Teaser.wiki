@@ -1,4 +1,4 @@
-Teaser allows users to create mapper parameter sets, which allow simulataneously benchmarking the performance of multiple parameters for a mapper on a data set.
+Teaser allows users to create mapper parameter sets, which allow simulataneously benchmarking the performance of a mapper given multiple parameter combinations on a data set.
 
 ##Adding new (existing) Parameter Sets to Teaser
 Individual or collections of parameter sets should be stored in YAML files with names matching the pattern ``parameter_x.yaml``, ``x`` being a short descriptive name. In order to add a parameter set file to Teaser, simply copy the file into the ``Teaser/setups`` directory.
