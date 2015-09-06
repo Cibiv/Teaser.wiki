@@ -1,4 +1,4 @@
-Teaser comes with a number of pre-installed and pre-configured mappers. This page shows how to select the mappers that should be benchmarked and how support for new mappers can be added.
+Teaser comes with a number of [[pre-installed|Preconfigured Mappers]] and [[pre-configured|Preconfigured Mappers]] mappers. This page shows how to select the mappers that should be benchmarked and how support for new mappers can be added.
 
 ##Adding existing Mapper Definitions to Teaser
 Individual mapper definitions should be stored in YAML files with names matching the pattern ``mapper_x.yaml``, ``x`` being a short descriptive name. In order to add a mapper definition file to Teaser, simply copy the file into the ``Teaser/setups`` directory.
