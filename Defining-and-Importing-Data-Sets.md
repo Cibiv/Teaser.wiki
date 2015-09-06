@@ -37,4 +37,43 @@ evaluation:
 To important a custom simulation, Teaser requires read file(s) in FASTQ format, and the gold standard file in SAM format. The gold standard file should contain an entry for each read, most importantly having the RNAME and POS fields set to the simulated source position.
 
 ###Configuration
-Set the `type` field of the data set to `simulated_custom`, the `import_read_files` to a list containing the absolute paths to either one or two FASTQ files. `import_gold_standard_file` should be set to the path of the SAM file containing the simulated source positions for each read.
+Set the `type` field of the data set to `simulated_custom`, the `import_read_files` to a list containing the absolute paths to either one or two FASTQ files. `import_gold_standard_file` should be set to the absolute path of the SAM file containing the simulated source positions for each read. Teaser will create copies of these files during the import process.
+
+##Real Read Data
+
+
+###Example
+``
+teaser:
+   tests:
+      #Default. This will calculate the read count to sample 
+      #based on estimated average read length and size of the reference.
+      real_se:
+         type: real
+         reference: E_coli.fasta
+         paired: No
+         import_read_files: [/path/to/my/reads.fastq]
+
+      #Sample 10000 reads
+      real_se_use_all:
+         type: real
+         reference: E_coli.fasta
+         paired: No
+         import_read_files: [/path/to/my/reads.fastq]
+         read_count: 10000
+
+      #Sampling disabled - all reads will be imported
+      real_se_use_all:
+         type: real
+         reference: E_coli.fasta
+         paired: No
+         import_read_files: [/path/to/my/reads.fastq]
+         sampling: {enable: No}
+
+      #Paired-end example
+      real_pe:
+         type: real
+         reference: E_coli.fasta
+         paired: Yes
+         import_read_files: [/path/to/my/reads_1.fastq,/path/to/my/reads_2.fastq]
+``
