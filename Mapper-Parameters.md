@@ -18,8 +18,8 @@ The list of parameter sets that should be executed can alternatively be set dire
  
 ```
 test_parameters:
-  - bowtie2_default
-  - bowtie2_generated
+  - bowtie2_presets
+  - bowtie2_exhaustive
 ```
 
 ##Creating new Parameter Sets
