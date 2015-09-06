@@ -23,3 +23,32 @@ test_mappers:
   - bowtie2
   - ngm
 ```
+
+##Example Mapper Definition: Stampy
+To define a new mapper, add a subsection to the ``mapper`` section in the main configuration. The following fields need to be set individually for each mapper:
+
+Field            | Description
+-----------------|------------------------
+bin              | Path to be mapper executable file(s).
+index_files      | List of reference sequence index files the mapper requires for mapping reads to a reference. Used to detect whether or not indexing needs to be performed.
+command_index    | Command for generating reference sequence index if one or more ``index_files`` are missing
+command          | Command for mapping single-end reads
+command_multi_read_files | Command for mapping paired-end reads
+param_paired     | Additional parameter that will be appended to the command when mapping paired-end reads
+
+```
+mappers:
+  stampy:
+     title: "Stampy"
+     type: MapperGeneric
+     bin: /software/local/bin/stampy
+     index_files:
+       - (r)_o.stidx
+       - (r)_o.sthash
+     command_index: (b) -G (r)_o (r); (b) -g (r)_o -H (r)_o
+     command: (b) (x) -t (t) -g (r)_o -h (r)_o -M (q) -o (o)
+     command_multi_read_files: (b) (x) -t (t) -g (r)_o -h (r)_o -o (o) -M (q1) (q2)
+     command_cleanup: ''
+     param_paired: ''
+
+```
