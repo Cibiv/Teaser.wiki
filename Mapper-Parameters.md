@@ -25,7 +25,7 @@ test_parameters:
 ##Creating new Parameter Sets
 Parameter sets are defined as subsections of the ``parameters`` section in configuration files. Two ways of defining a parameter set exist: Either a flat list of values, or a list of values for single parameters, which is used to enumerate all possible combinations. The example below shows the definition of two parameter sets for the Bowtie 2 mapper.
 
-In order for your parameter set to be automatically loaded, it should be named according to the ``parameter_x.yaml`` pattern. We encourage users to share their personal parameter sets, which we will then make publicly available for others to download.
+In order for your parameter set to be automatically loaded, it should be named according to the ``parameter_x.yaml`` pattern and be placed in the `Teaser/setups` directory. We encourage users to share their personal parameter sets, which we will then make publicly available for others to download.
 
 ```
 #In this section, additional parameter sets are defined.
