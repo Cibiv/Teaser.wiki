@@ -1,4 +1,4 @@
-Teaser is controlled using YAML configuration files. In the configuration file, the data sets, mappers and parameter settings are defined, and the evaluation process can be adapted.  
+Teaser is controlled using YAML configuration files. In the configuration file, the data sets, mappers and parameter settings are defined, and the evaluation process can be adapted. The Teaser web interface provides a graphical interface for the creation of these configuration files.
 
 This page gives a few examples for configuration files and descriptions for the available sections and fields.
 
