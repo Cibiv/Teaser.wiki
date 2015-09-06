@@ -1,4 +1,4 @@
-Welcome to the Teaser wiki!
+Welcome to the Teaser Wiki!
 
 # Introduction
 
