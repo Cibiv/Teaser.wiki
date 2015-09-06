@@ -1,17 +1,17 @@
 Teaser allows users to create mapper parameter sets, which allow simulataneously benchmarking the performance of a mapper given multiple parameter combinations on a data set.
 
-##Adding Existing Parameter Sets to Teaser
+##Adding existing Parameter Sets to Teaser
 Individual or collections of parameter sets should be stored in YAML files with names matching the pattern ``parameter_x.yaml``, ``x`` being a short descriptive name. In order to add a parameter set file to Teaser, simply copy the file into the ``Teaser/setups`` directory.
 
-##Usage in Web Interface
+##Using Parameter Sets: Web Interface
 To test individual parameter sets using the Teaser web interface, simply choose them from the dropdown list in the "Evaluation" step. The web interface must be restarted in order for newly added parameter sets to appear.
 
-##Usage in Command-Line
+##Using Parameter Sets: Command-Line mode
 ``./teaser.py my_config -lp`` lists the available parameter sets and quits.
 
 ``./teaser.py my_config -p bowtie2_default,bowtie2_generated`` will test Bowtie 2 using two parameter sets for the data sets defined in ``my_config``.
 
-##Usage in Configuration
+##Using Parameter Sets: In Configuration
 The list of parameter sets that should be executed can alternatively be set directly in the configuration, using the ``test_parameters`` field. For the Bowtie 2 example parameter sets, add the following lines to the end of your benchmark configuration file:
  
 ```
@@ -21,7 +21,7 @@ test_parameters:
 ```
 
 ##Creating new Parameter Sets
-Parameter sets are defined as subsections of the ``parameters`` section in configuration files. Two ways of defining a parameter set exist: Either a flat list of values, or a list of values for single parameters, which is then used to enumerate all possible combinations.
+Parameter sets are defined as subsections of the ``parameters`` section in configuration files. Two ways of defining a parameter set exist: Either a flat list of values, or a list of values for single parameters, which is used to enumerate all possible combinations. The example below shows the definition of two parameter sets for the Bowtie 2 mapper.
 
 ```
 #In this section, additional parameter sets are defined.
