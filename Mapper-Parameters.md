@@ -1,20 +1,58 @@
 Teaser allows users to create mapper parameter sets, which allow simulataneously benchmarking multiple parameters for a mapper on a data set.
 
-##Adding new parameter sets
-Parameter should be stored in YAML files with names matching the pattern ``parameter_x.yaml``, ``x`` being a short descriptive name. In order to add them to Teaser, simply copy/download the file into the ``Teaser/setups`` directory.
+##Adding new Parameter Sets
+Parameter should be stored in YAML files with names matching the pattern ``parameter_x.yaml``, ``x`` being a short descriptive name. In order to add them to Teaser, simply copy the file into the ``Teaser/setups`` directory.
 
 ##Usage in Web Interface
-To test parameter sets using the Teaser web interface, simply choose them from the dropdown list in the "Evaluation" step.
+To test parameter sets using the Teaser web interface, simply choose them from the dropdown list in the "Evaluation" step. The web interface must be restarted for newly added parameter sets to appear.
 
 ##Usage in Command-Line
-``./teaser.py my_config -lp`` lists the available parameter sets and exits.
+``./teaser.py my_config -lp`` lists the available parameter sets and quits.
 ``./teaser.py my_config -p bowtie2_default,bowtie2_generated`` tests Bowtie 2 using two parameter sets for the data sets defined in ``my_config``.
 
 ##Usage in Configuration
-The list of parameter sets that should be executed can alternatively be set directly in the configuration, using the ``test_parameters`` field. For the Bowtie 2 example parameter sets, add the following lines to the end of your configuration file:
+The list of parameter sets that should be executed can alternatively be set directly in the configuration, using the ``test_parameters`` field. For the Bowtie 2 example parameter sets, add the following lines to the end of your benchmark configuration file:
  
-``
+```
 test_parameters:
   - bowtie2_default
   - bowtie2_generated
-`` 
+```
+
+##Creating new Parameter Sets
+Parameter sets are defined as subsections of the ``parameters`` section in configuration files. Two ways of defining a parameter set exist.
+
+```
+parameters:
+   bowtie2_default:
+      title: Presets
+      mapper: bowtie2
+      define:
+        - "--very-fast"
+        - "--fast"
+        - "--sensitive"
+        - "--very-sensitive"
+        - "--very-fast-local"
+        - "--fast-local"
+        - "--sensitive-local"
+        - "--very-sensitive-local"
+
+   bowtie2_generated:
+      title: Exhaustive
+      mapper: bowtie2
+      generate:
+        -
+         - "-D 5"
+         - "-D 15"
+         - "-D 30"
+
+        -
+         - "-R 1"
+         - "-R 5"
+         - "-R 20"
+
+        -
+         - "-L 15"
+         - "-L 20"
+         - "-L 30"
+```
