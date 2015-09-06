@@ -60,6 +60,7 @@ teaser:
          paired: Yes
          import_read_files: [/path/to/my/reads1.fastq,/path/to/my/reads2.fastq]
          import_gold_standard_file: [/path/to/my/alignments.sam]
+```
 
 ##Real Read Data
 For real read data, Teaser cannot evaluate correctness of alignments. However, the mapped percentage of reads and performance metrics are available and may be useful for a comparison with results from a simulation.
