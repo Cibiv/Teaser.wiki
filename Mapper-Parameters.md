@@ -7,6 +7,8 @@ Individual or collections of parameter sets should be stored in YAML files with 
 To test individual parameter sets using the Teaser web interface, simply choose them from the dropdown list in the "Evaluation" step. The web interface must be restarted in order for newly added parameter sets to appear.
 
 ##Using Parameter Sets: Command-Line mode
+See [[Command Line]] for general information.
+
 ``./teaser.py my_config -lp`` lists the available parameter sets and quits.
 
 ``./teaser.py my_config -p bowtie2_default,bowtie2_generated`` will test Bowtie 2 using two parameter sets for the data sets defined in ``my_config``.
