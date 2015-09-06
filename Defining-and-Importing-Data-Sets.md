@@ -3,7 +3,7 @@
 Teaser can test mappers for simulated and real data. The main difference is that for simulated data, Teaser uses the source position of each read as given by the simulator, as gold standard for evaluating if a read was mapped correctly. For simulated data, users can either choose to use the built-in simulation pipeline (Mason or DWGSIM) or to import a custom simulation.
 
 ##Built-in Simulation
-The built-in simulation of Teaser allows defining a data set through a number of parameters such as sequencing platform, read length and mutation rates. Internally, currently Mason and DWGSIM are used as simulators.
+The built-in simulation of Teaser allows defining a data set through a number of parameters such as sequencing platform, read length and mutation rates. Internally, Mason and DWGSIM are used as simulators.
 
 ###Configuration
 To add a simulated data set, add a new subsection to the teaser.tests section in the configuration file. The type field is by default already set to `simulated_teaser`.
