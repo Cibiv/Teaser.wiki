@@ -13,6 +13,6 @@ To get started using the command-line version of Teaser see [[Command Line]].
 
 For details on how to define simulated and real data sets see [[Defining and Importing Data Sets]].
 
-For information on how to load, create and use parameter sets see [[Mapper Parameters]].
+For information on how to create, install and use parameter sets see [[Mapper Parameters]].
 
 For details on how to add support for different mappers see [[Mappers]].
