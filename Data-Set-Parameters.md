@@ -17,7 +17,7 @@ mutation_indel_avg_len | 1         | Average length for indels in base pairs
 error_rate_mult | 1                | Multiplier for overall sequencing error rate
 
 ##Sampling
-Prior to simulation, Teaser by default samples a number of small regions from the reference genome. For most use cases it is sufficient to rely on the default values for this subsampling process.
+Prior to simulation, Teaser by default samples a number of small regions from the reference genome. For most use cases it is sufficient to rely on the default values for this process.
 
 Parameter       | Default          | Description
 ----------------|------------------|---------------------------------
