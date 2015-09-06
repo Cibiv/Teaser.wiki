@@ -11,28 +11,8 @@ We recommend placing configuration files in the `Teaser/setups` directory.
 Teaser will by default place results in the `Teaser/reports` directory.
 Simulated read data and intermediate files are placed in the `Teaser/tests_generated` directory.
 
-## Command-Line Parameters
-While most aspects of Teaser are controlled through the configuration file, there is a number of useful command-line parameters:
-
-Parameter | Description
-----------| -----------
--fg       | Override existing data sets. Used to apply changes to an already existing data set
--fr       | Force running all mappers for all data sets, even if cached results exist
-
-## Basic Configuration
-For new users, we recommend adopting the basic Teaser configuration by adding the following two lines to the beginning of the configuration file:
-```
-include:
-  - base_teaser
-
-report:
-   name: my_empty_report
-```
-
-This will import the mappers and simulation methods as described in the Teaser publication.
-
 ## Example Configuration: Defining a data set
-This example shows how to create a configuration for testing a simulated data set. Given this configuration, Teaser will automatically simulate reads, evaluate mappers and generate a report.
+This example shows how to create a configuration for testing a simulated data set. Given this configuration, Teaser will automatically simulate reads, evaluate mappers and generate a report. For details on how to defining and importing simulated and real data sets, see [[Defining and Importing Data Sets]]
 ```
 include:
   - base_teaser.yaml
@@ -169,3 +149,11 @@ threads: 3
 sub_max_memory: 16000
 sub_max_runtime: 3600
 ```
+
+## Command-Line Parameters
+While most aspects of Teaser are controlled through the configuration file, there is a number of useful command-line parameters:
+
+Parameter | Description
+----------| -----------
+-fg       | Override existing data sets. Used to apply changes to an already existing data set
+-fr       | Force running all mappers for all data sets, even if cached results exist
