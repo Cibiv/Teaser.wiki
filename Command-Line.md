@@ -37,7 +37,7 @@ Then, execute ``./teaser.py my_ecoli_benchmark``
 After the process finished, you can view the report in ``Teaser/reports/my_ecoli_benchmark``. During the benchmark, the report shows the benchmark progress.
 
 ## Command-Line Parameters
-While most aspects of Teaser are controlled through the configuration file, there is a number of useful command-line parameters:
+While most aspects of Teaser are controlled through the configuration file, there is a number of useful command-line options:
 
 Parameter | Description
 ----------| -----------
@@ -48,3 +48,5 @@ Parameter | Description
 -fg       | Override existing data sets. Used to apply changes to an already existing data set
 -fr       | Force running all mappers for all data sets, even if cached results exist
 -mcpu     | Measure CPU time instead of wall-clock time for mappers
+
+For a full list of available command-line options, run Teaser with `./teaser.py --help`.
