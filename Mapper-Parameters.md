@@ -1,10 +1,10 @@
 Teaser allows users to create mapper parameter sets, which allow simulataneously benchmarking the performance of multiple parameters for a mapper on a data set.
 
 ##Adding new (existing) Parameter Sets to Teaser
-Individual or collections of parameter sets should be stored in YAML files with names matching the pattern ``parameter_x.yaml``, ``x`` being a short descriptive name. In order to add them to Teaser, simply copy the file into the ``Teaser/setups`` directory.
+Individual or collections of parameter sets should be stored in YAML files with names matching the pattern ``parameter_x.yaml``, ``x`` being a short descriptive name. In order to add a parameter set file to Teaser, simply copy the file into the ``Teaser/setups`` directory.
 
 ##Usage in Web Interface
-To test parameter sets using the Teaser web interface, simply choose them from the dropdown list in the "Evaluation" step. The web interface must be restarted in order for newly added parameter sets to appear.
+To test individual parameter sets using the Teaser web interface, simply choose them from the dropdown list in the "Evaluation" step. The web interface must be restarted in order for newly added parameter sets to appear.
 
 ##Usage in Command-Line
 ``./teaser.py my_config -lp`` lists the available parameter sets and quits.
