@@ -36,19 +36,42 @@ evaluation:
 ##Custom Simulation
 To important a custom simulation, Teaser requires read file(s) in FASTQ format, and the gold standard file in SAM format. The gold standard file should contain an entry for each read, most importantly having the RNAME and POS fields set to the simulated source position.
 
+Teaser does not apply subsampling to custom simulations. Read-files are imported directly.
+
 ###Configuration
 Set the `type` field of the data set to `simulated_custom`, the `import_read_files` to a list containing the absolute paths to either one or two FASTQ files (the `paired` field must be set to `Yes` or `No` accordingly). `import_gold_standard_file` should be set to the absolute path of the SAM file containing the simulated source positions for each read. Teaser will create copies of these files during the import process.
-
-##Real Read Data
-For real read data, Teaser cannot evaluate correctness of alignments. However, the mapped percentage of reads and performance metrics are available and may be useful for a comparison with results from a simulation.
-
-###Configuration
-Set the `type` field of the data set to `simulated_custom`, the `import_read_files` to a list containing the absolute paths to either one or two FASTQ files (the `paired` field must be set to `Yes` or `No` accordingly). By default, Teaser will automatically sample a number of reads from the input.
 
 ###Example
 ```
 teaser:
    tests:
+      #Custom simulation import example 1
+      custom_se:
+         type: simulated_custom
+         reference: E_coli.fasta
+         paired: No
+         import_read_files: [/path/to/my/reads.fastq]
+         import_gold_standard_file: [/path/to/my/alignments.sam]
+
+      #Custom simulation import example 2
+      custom_pe:
+         type: simulated_custom
+         reference: E_coli.fasta
+         paired: Yes
+         import_read_files: [/path/to/my/reads1.fastq,/path/to/my/reads2.fastq]
+         import_gold_standard_file: [/path/to/my/alignments.sam]
+
+##Real Read Data
+For real read data, Teaser cannot evaluate correctness of alignments. However, the mapped percentage of reads and performance metrics are available and may be useful for a comparison with results from a simulation.
+
+###Configuration
+Set the `type` field of the data set to `real`, the `import_read_files` to a list containing the absolute paths to either one or two FASTQ files (the `paired` field must be set to `Yes` or `No` accordingly). By default, Teaser will automatically sample a number of reads from the input.
+
+###Example
+```
+teaser:
+   tests:
+      #Real data import example 1
       #Default. This will calculate the read count to sample 
       #based on estimated average read length and size of the reference.
       real_se:
@@ -57,6 +80,7 @@ teaser:
          paired: No
          import_read_files: [/path/to/my/reads.fastq]
 
+      #Real data import example 2
       #Sample 10000 reads
       real_se_use_all:
          type: real
@@ -65,6 +89,7 @@ teaser:
          import_read_files: [/path/to/my/reads.fastq]
          read_count: 10000
 
+      #Real data import example 3
       #Sampling disabled - all reads will be imported
       real_se_use_all:
          type: real
@@ -73,6 +98,7 @@ teaser:
          import_read_files: [/path/to/my/reads.fastq]
          sampling: {enable: No}
 
+      #Real data import example 4
       #Paired-end example
       real_pe:
          type: real
