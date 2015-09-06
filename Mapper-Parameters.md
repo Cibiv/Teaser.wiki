@@ -25,6 +25,8 @@ test_parameters:
 ##Creating new Parameter Sets
 Parameter sets are defined as subsections of the ``parameters`` section in configuration files. Two ways of defining a parameter set exist: Either a flat list of values, or a list of values for single parameters, which is used to enumerate all possible combinations. The example below shows the definition of two parameter sets for the Bowtie 2 mapper.
 
+In order for your parameter set to be automatically loaded, it should be named according to the ``parameter_x.yaml`` pattern. We encourage users to share their personal parameter sets, which we will then make publicly available for others to download.
+
 ```
 #In this section, additional parameter sets are defined.
 parameters:
@@ -50,6 +52,7 @@ parameters:
       #In the 'generate' subsection of a parameter set, Teaser expects a list of parameters (in this case -D, -R and -L) and
       #for each parameter again a list of values that should be tested.
       #In the end, Teaser will enumerate and evaluate the mapper for all possible combinations of parameter values. (in this case 3*3*3=27 combinations)
+      #ie.: -D 5 -R 1 -L 15, -D 5 -R 1 -L 30, etc.
       generate: 
         -
          - "-D 5"
