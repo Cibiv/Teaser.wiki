@@ -7,6 +7,8 @@ Individual mapper definitions should be stored in YAML files with names matching
 To test individual mappers using the Teaser web interface, simply choose them from the dropdown list in the "Evaluation" step. The web interface must be restarted in order for newly added mappers to appear.
 
 ##Using Mappers: Command-Line mode
+See [[Command Line]] for general information.
+
 ``./teaser.py my_config -lm`` lists the available mappers and quits.
 
 ``./teaser.py my_config -m bwa,bwamem`` will benchmark BWA and BWA-MEM for the data sets defined in ``my_config``.
