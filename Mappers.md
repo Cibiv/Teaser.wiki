@@ -24,7 +24,7 @@ test_mappers:
   - ngm
 ```
 
-##Example Mapper Definition: Stampy
+##Mapper Definition: Fields
 To define a new mapper, add a subsection to the ``mapper`` section in the main configuration. The following fields need to be set individually for each mapper:
 
 Field            | Description
@@ -35,6 +35,20 @@ command_index    | Command for generating reference sequence index if one or mor
 command          | Command for mapping single-end reads
 command_multi_read_files | Command for mapping paired-end reads
 param_paired     | Additional parameter that will be appended to the command when mapping paired-end reads
+
+##Mapper Definition: Placeholders
+
+Placeholder      | Description
+-----------------|-----------------------
+(b) / (b1),(b2),... | Mapper binary path
+(r)              | Reference sequence filename (.fasta)
+(q) / (q1),(q2)  | Query (reads) filename (.fastq)
+(o)              | Output filename (.sam)
+(t)              | Allowed thread count
+(x)              | Additional parameters
+
+
+##Example Mapper Definition: Stampy
 
 ```
 mappers:
