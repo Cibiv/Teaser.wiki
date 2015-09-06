@@ -9,7 +9,7 @@ To test individual parameter sets using the Teaser web interface, simply choose 
 ##Usage in Command-Line
 ``./teaser.py my_config -lp`` lists the available parameter sets and quits.
 
-``./teaser.py my_config -p bowtie2_default,bowtie2_generated`` tests Bowtie 2 using two parameter sets for the data sets defined in ``my_config``.
+``./teaser.py my_config -p bowtie2_default,bowtie2_generated`` will test Bowtie 2 using two parameter sets for the data sets defined in ``my_config``.
 
 ##Usage in Configuration
 The list of parameter sets that should be executed can alternatively be set directly in the configuration, using the ``test_parameters`` field. For the Bowtie 2 example parameter sets, add the following lines to the end of your benchmark configuration file:
@@ -23,7 +23,8 @@ test_parameters:
 ##Creating new Parameter Sets
 Parameter sets are defined as subsections of the ``parameters`` section in configuration files. Two ways of defining a parameter set exist: Either a flat list of values, or a list of values for single parameters, which is then used to enumerate all possible combinations.
 
-```#In this section, additional parameter sets can be defined.
+```
+#In this section, additional parameter sets can be defined.
 parameters:
    bowtie2_presets: #Internal ID of the parameter set
       title: Presets #Displayed name of the parameter set
