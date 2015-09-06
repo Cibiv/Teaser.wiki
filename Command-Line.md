@@ -14,7 +14,7 @@ Teaser will by default place results in the `Teaser/reports` directory.
 Teaserr will by default place simulated read data and intermediate files in the `Teaser/tests_generated` directory.
 
 ## Example: Defining a Simple Data Set
-This example shows a configuration file for benchmarking a simulated data set. Given this configuration, Teaser will automatically simulate reads, evaluate mappers and generate a report. For details on how to define and import simulated or real data sets, see [[Defining and Importing Data Sets]]. Further, the [[Data Set Parameters]] page contains a list of parameters for the built-in simulation provided by Teaser.
+This example shows a configuration file for benchmarking a simulated data set. Given this configuration, Teaser will automatically simulate reads, evaluate mappers and generate a report. For details on how to define and import simulated or real data sets, see [[Defining Data Sets]]. Further, the [[Table of Data Set Parameters]] page contains a list of parameters for the built-in simulation provided by Teaser.
 ```
 include:
   - base_teaser.yaml
