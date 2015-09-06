@@ -15,7 +15,7 @@ See [[Command Line]] for general information.
 
 ``./teaser.py my_config -m bwa,bwamem`` will benchmark BWA and BWA-MEM for the data sets defined in ``my_config``.
 
-##Benchmarking Mappers: Selecting using Configuration
+##Benchmarking Mappers: Using the Configuration File
 The list of mappers that should be benchmarked can alternatively be set directly in the configuration, using the ``test_mappers`` field. For example:
  
 ```
