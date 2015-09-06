@@ -106,4 +106,4 @@ teaser:
          reference: E_coli.fasta
          paired: Yes
          import_read_files: [/path/to/my/reads_1.fastq,/path/to/my/reads_2.fastq]
-``
+```
