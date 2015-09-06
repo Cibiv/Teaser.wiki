@@ -8,6 +8,7 @@ To test individual parameter sets using the Teaser web interface, simply choose 
 
 ##Usage in Command-Line
 ``./teaser.py my_config -lp`` lists the available parameter sets and quits.
+
 ``./teaser.py my_config -p bowtie2_default,bowtie2_generated`` tests Bowtie 2 using two parameter sets for the data sets defined in ``my_config``.
 
 ##Usage in Configuration
