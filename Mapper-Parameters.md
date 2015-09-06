@@ -1,4 +1,4 @@
-Teaser allows users to create mapper parameter sets, which allow simulataneously benchmarking multiple parameters for a mapper on a data set.
+Teaser allows users to create mapper parameter sets, which allow simulataneously benchmarking the performance of multiple parameters for a mapper on a data set.
 
 ##Adding new (existing) Parameter Sets to Teaser
 Individual or collections of parameter sets should be stored in YAML files with names matching the pattern ``parameter_x.yaml``, ``x`` being a short descriptive name. In order to add them to Teaser, simply copy the file into the ``Teaser/setups`` directory.
@@ -22,12 +22,14 @@ test_parameters:
 ##Creating new Parameter Sets
 Parameter sets are defined as subsections of the ``parameters`` section in configuration files. Two ways of defining a parameter set exist: Either a flat list of values, or a list of values for single parameters, which is then used to enumerate all possible combinations.
 
-```
+```#In this section, additional parameter sets can be defined.
 parameters:
-   bowtie2_default:
-      title: Presets
-      mapper: bowtie2
-      define:
+   bowtie2_presets: #Internal ID of the parameter set
+      title: Presets #Displayed name of the parameter set
+      mapper: bowtie2 #Internal ID of the mapper this parameter set is for.
+
+      #In the 'define' subsection of a parameter set, Teaser expects a flat list of parameters which are then tested individually.
+      define: 
         - "--very-fast"
         - "--fast"
         - "--sensitive"
@@ -37,10 +39,14 @@ parameters:
         - "--sensitive-local"
         - "--very-sensitive-local"
 
-   bowtie2_generated:
+   bowtie2_exhaustive:
       title: Exhaustive
       mapper: bowtie2
-      generate:
+
+      #In the 'generate' subsection of a parameter set, Teaser expects a list of parameters (in this case -D, -R and -L) and
+      #for each parameter again a list of values that should be tested.
+      #In the end, Teaser will enumerate and evaluate the mapper for all possible combinations of parameter values.
+      generate: 
         -
          - "-D 5"
          - "-D 15"
