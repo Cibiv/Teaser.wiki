@@ -2,17 +2,18 @@
 
 Teaser can test mappers for simulated and real data. The main difference is that for simulated data, Teaser uses the source position of each read as given by the simulator, as gold standard for evaluating if a read was mapped correctly. For simulated data, users can either choose to use the built-in simulation pipeline (Mason or DWGSIM) or to import a custom simulation.
 
-#Built-in Simulation
-The built-in simulation of Teaser allows defining a data set through a number of parameters such as sequencing platform, read length and mutation rates.
+##Built-in Simulation
+The built-in simulation of Teaser allows defining a data set through a number of parameters such as sequencing platform, read length and mutation rates. Internally, currently Mason and DWGSIM are used as simulators.
 
-##Configuration
-To add a simulated data set, add a new subsection to the teaser.tests section in the configuration file.
+###Configuration
+To add a simulated data set, add a new subsection to the teaser.tests section in the configuration file. The type field is by default already set to `simulated_teaser`.
 
-##Example
+###Example
 ```
 teaser:
   tests:
     my_ecoli_dataset: #Internal name of the data set
+       type: simulated_teaser
        reference: E_coli.fasta
        platform: illumina
        simulator: mason
@@ -27,10 +28,13 @@ teaser:
 
        #(Optional) Title of the data set to be shown in reports
        title: Dros Test
+
+evaluation:
+   threshold: 75
 ```
 
-#Custom Simulation
+##Custom Simulation
 To important a custom simulation, Teaser requires read file(s) in FASTQ format, and the gold standard file in SAM format. The gold standard file should contain an entry for each read, most importantly having the RNAME and POS fields set to the simulated source position.
 
-##Configuration
+###Configuration
 Set the `type` field of the data set to `simulated_custom`, the `import_read_files` to a list containing the absolute paths to either one or two FASTQ files. `import_gold_standard_file` should be set to the path of the SAM file containing the simulated source positions for each read.
