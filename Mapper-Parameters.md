@@ -11,7 +11,7 @@ See [[Command Line]] for general information.
 
 ``./teaser.py my_config -lp`` lists the available parameter sets and quits.
 
-``./teaser.py my_config -p bowtie2_default,bowtie2_generated`` will test Bowtie 2 using two parameter sets for the data sets defined in ``my_config``.
+``./teaser.py my_config -p bowtie2_presets,bowtie2_exhaustive`` will test Bowtie 2 using two parameter sets for the data sets defined in ``my_config``.
 
 ##Using Parameter Sets: In Configuration
 The list of parameter sets that should be executed can alternatively be set directly in the configuration, using the ``test_parameters`` field. For the Bowtie 2 example parameter sets, add the following lines to the end of your benchmark configuration file:
