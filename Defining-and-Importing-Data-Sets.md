@@ -6,7 +6,7 @@ Teaser can test mappers for simulated and real data. The main difference is that
 The built-in simulation of Teaser allows defining a data set through a number of parameters such as sequencing platform, read length and mutation rates.
 
 ##Configuration
-To add a simulated data set, add a new subsection to the teaser.tests section in the setup.
+To add a simulated data set, add a new subsection to the teaser.tests section in the configuration file.
 
 ##Example
 ```
