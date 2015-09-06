@@ -30,7 +30,11 @@ evaluation:
 report: {name: my_ecoli_benchmark}
 ```
 
-For testing this data set, copy the configuration from above into a new file ``Teaser/setups/my_ecoli_benchmark.yaml``. Then, execute ``./teaser.py my_ecoli_benchmark``. After the process finished, you can view the report in ``Teaser/reports/my_ecoli_benchmark``.
+For testing this data set, copy the configuration from above into a new file ``Teaser/setups/my_ecoli_benchmark.yaml``.
+
+Then, execute ``./teaser.py my_ecoli_benchmark``
+
+After the process finished, you can view the report in ``Teaser/reports/my_ecoli_benchmark``. During the benchmark, the report shows the benchmark progress.
 
 ## Command-Line Parameters
 While most aspects of Teaser are controlled through the configuration file, there is a number of useful command-line parameters:
