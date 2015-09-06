@@ -11,7 +11,7 @@ We recommend placing configuration files in the `Teaser/setups` directory.
 Teaser will by default place results in the `Teaser/reports` directory.
 Simulated read data and intermediate files are placed in the `Teaser/tests_generated` directory.
 
-## Example Configuration: Defining a Simple Data Set
+## Example: Defining a Simple Data Set
 This example shows a configuration file for testing a simulated data set. Given this configuration, Teaser will automatically simulate reads, evaluate mappers and generate a report. For details on how to define and import simulated or real data sets, see [[Defining and Importing Data Sets]]. Further, the [[Data Set Parameters]] page contains a list of parameters for the built-in simulation provided by Teaser.
 ```
 include:
@@ -19,14 +19,16 @@ include:
 
 teaser:
    tests:
-      ecoli_test:
+      my_ecoli_dataset:
          reference: E_coli.fasta
 
 evaluation:
    pos_threshold: 10
 
-report: {name: example_ecoli}
+report: {name: my_ecoli_benchmark}
 ```
+
+For testing this data set, copy the configuration from above into a new file ``Teaser/setups/my_ecoli_benchmark.yaml``. Then, execute ``./teaser.py my_ecoli_benchmark``. After the process finished, you can view the report in ``Teaser/reports/my_ecoli_benchmark``.
 
 ## Example Configuration: Advanced data set definition, adding new mappers and parameter sets, controlling evaluation
 
