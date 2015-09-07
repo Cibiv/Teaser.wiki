@@ -89,7 +89,7 @@ teaser:
 
       #Real data import example 2
       #Sample 10000 reads
-      real_se_use_all:
+      real_se_use_custom:
          type: real
          reference: E_coli.fasta
          paired: No
