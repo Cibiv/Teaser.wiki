@@ -57,7 +57,7 @@ teaser:
          reference: E_coli.fasta
          paired: No
          import_read_files: [/path/to/my/reads.fastq]
-         import_gold_standard_file: [/path/to/my/alignments.sam]
+         import_gold_standard_file: /path/to/my/alignments.sam
 
       #Custom simulation import example 2
       custom_pe:
@@ -65,7 +65,7 @@ teaser:
          reference: E_coli.fasta
          paired: Yes
          import_read_files: [/path/to/my/reads1.fastq,/path/to/my/reads2.fastq]
-         import_gold_standard_file: [/path/to/my/alignments.sam]
+         import_gold_standard_file: /path/to/my/alignments.sam
 ```
 
 ##Real Read Data
