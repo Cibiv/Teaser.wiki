@@ -15,7 +15,7 @@ include:
 
 teaser:
   tests:
-    my_ecoli_dataset: #Internal name of the data set
+    my_customized_ecoli_dataset: #Internal name of the data set
        type: simulated_teaser
        reference: E_coli.fasta
        platform: illumina
