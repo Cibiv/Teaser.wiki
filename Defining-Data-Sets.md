@@ -76,6 +76,9 @@ Set the `type` field of the data set to `real`, the `import_read_files` to a lis
 
 ###Example
 ```
+include:
+  - base_teaser
+
 teaser:
    tests:
       #Real data import example 1
