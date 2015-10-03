@@ -25,6 +25,8 @@ test_parameters:
 ##Creating new Parameter Sets
 Parameter sets are defined as subsections of the ``parameters`` section in configuration files. Two ways of defining a parameter set exist: Either a flat list of values, or a list of values for single parameters, which is used to enumerate all possible combinations. The example below shows the definition of two parameter sets for the Bowtie 2 mapper.
 
+The example `ngm_sensitivity` on the bottom shows how the range of values for a parameter can be defined in terms of `min`, `max` and `step`.
+
 In order for your parameter set to be automatically loaded, it should be named according to the ``parameter_x.yaml`` pattern and be placed in the `Teaser/setups` directory. We encourage users to share their personal parameter sets, which we will then make publicly available for others to download.
 
 ```
@@ -68,4 +70,11 @@ parameters:
          - "-L 15"
          - "-L 20"
          - "-L 30"
+
+    ngm_sensitivity:
+       title: NGM Sensitivity Range
+       mapper: ngm
+       define:
+         #Range definition: ["Parameter", min, max, step]
+         - ["-s", 0.1, 0.9, 0.1]
 ```
