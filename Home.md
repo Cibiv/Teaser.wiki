@@ -5,4 +5,4 @@ Welcome to the Teaser Wiki! This page serves an entry point for finding document
 * For information on how to create, install and use parameter sets see [[Parameter Sets]].
 * For details on how to add support for different mappers see [[Mappers]].
 * To get started using the command-line version of Teaser see [[Command Line]].
-* For details on how to define simulated and real data sets see [[Defining Data Sets]].
+* For details on how to define simulated and real data sets see [[Configuring Data Sets]].
