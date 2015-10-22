@@ -36,7 +36,6 @@ command_index    | Command for generating reference sequence index if one or mor
 command          | Command for mapping single-end reads
 command_multi_read_files | Command for mapping paired-end reads
 command_cleanup | Optional command for cleaning up mapper output. Default output files are automatically removed by Teaser.
-param_paired     | Additional parameter that will be appended to the command when mapping paired-end reads
 
 ##Mapper Definition: Placeholders
 
