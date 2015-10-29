@@ -51,7 +51,7 @@ Placeholder      | Description
 (x)              | Additional parameters
 
 
-##Example Mapper Definition: Stampy
+##Example Mapper Definition: BWA
 
 ```
 mappers:
