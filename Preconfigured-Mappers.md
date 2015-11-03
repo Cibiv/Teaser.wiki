@@ -17,5 +17,7 @@ The following mappers are preconfigured with Teaser. For usage, replace the cont
 
 Mapper Name   | Teaser ID
 ------------- | -------------
+Bowtie        | bowtie
+CUSHAW3       | cushaw3
 Stampy        | stampy
 segemehl      | segemehl
