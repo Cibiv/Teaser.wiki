@@ -48,5 +48,6 @@ Parameter | Description
 -fg       | Override existing data sets. Used to apply changes to an already existing data set
 -fr       | Force running all mappers for all data sets, even if cached results exist
 -mcpu     | Measure CPU time instead of wall-clock time for mappers
+-er       | Export analysis results for every read as CSV
 
 For a full list of available command-line options, run Teaser with `./teaser.py --help`.
