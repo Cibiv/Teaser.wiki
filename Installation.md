@@ -5,7 +5,7 @@ For advanced users we recommend installing Teaser directly on your PC or cluster
 * Python 2.x (should be in PATH as `python`)
 
 Packages that may need to be installed before downloading and installing Teaser:
-* python-pip
+* python-pip (should be in PATH as `pip`)
 * python-dev
 
 Packages that may be needed for the automatic building of mapper binaries:
