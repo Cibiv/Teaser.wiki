@@ -21,3 +21,14 @@ cd Teaser
 ```
 
 ###Example Usage:
+To test if everything is working, you can try benchmarking mappers for a pre-defined E. coli dataset using the following command:
+
+```
+./teaser.py example_ecoli.yaml
+```
+
+To open a web interface (GUI) for defining and running benchmarks, just enter:
+```
+./server.py
+```
+
