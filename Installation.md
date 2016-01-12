@@ -36,4 +36,4 @@ For more information on running Teaser from the command line, see [[Command Line
 ./server.py
 ```
 
-For more information on how to use the web browser interface, see [[Web Interface|Web-Interface]].
+For more information on how to use the web browser interface, see [[Web Browser Interface|Web-Browser-Interface]].
