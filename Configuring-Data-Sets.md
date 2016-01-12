@@ -1,6 +1,4 @@
-**Note:** This page concerns defining data sets manually in the Teaser configuration. For most cases, we suggest using the graphical web interface instead. The web interface can also be used to only generate the desired configuration file, which can then be moved and executed on any other machine.
-
-Teaser can benchmark mappers for simulated and real data. The main difference is that for simulated data, Teaser uses the source position of each read as given by the simulator, as gold standard for evaluating if a read was mapped correctly. For simulated data, users can either choose to use the built-in simulation pipeline (Mason or DWGSIM) or to import a custom simulation.
+**Note:** This page is about defining data sets manually in the Teaser configuration. For most cases, we suggest using the graphical [[web interface|Web Browser Interface]] instead. The web interface can also be used to only generate the desired configuration file, which can then be moved and executed on any other machine.
 
 ##Built-in Simulation
 The built-in simulation of Teaser allows defining a data set through a number of parameters such as sequencing platform, read length and mutation rates. Internally, Mason and DWGSIM are used as simulators.
