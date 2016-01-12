@@ -55,8 +55,8 @@ The respective Wiki pages explain how to [create new parameter sets](https://git
 ###Importing Data Sets
 To import custom or real read data sets, place the data files in the `Teaser/import` directory. You will then be able to select the files to import in the web interface.
 
-##Starting a Local Web Interface
-The web interface can be started locally and is sufficient for most tasks, including benchmarking newly added reference genomes, mappers and parameter sets.
+##Starting a Local Web GUI
+The web GUI can be started locally and is sufficient almost all tasks, including benchmarking newly added reference genomes, mappers and parameter sets.
 
 To start the web interface, execute the following command in the main Teaser directory:
 ```
