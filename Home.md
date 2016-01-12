@@ -84,7 +84,7 @@ Example usage: Running the built-in E. coli example benchmark, only for BWA-MEM 
 ```
 
 ## Learning more
-* To get started using the local web interface of Teaser see [[Web Interface]].
+* To get started using the local web interface of Teaser see [[Web Browser Interface]].
 * For information on how to create, install and use parameter sets see [[Parameter Sets]].
 * For details on how to add support for different mappers see [[Mappers]].
 * To get started using the command-line version of Teaser see [[Command Line]].
