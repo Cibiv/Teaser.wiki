@@ -29,10 +29,10 @@ cd Teaser
 
 For more information on running Teaser from the command line, see [[Command-Line|Command Line]].
 
-* To open a web interface (GUI) for defining and running benchmarks, just enter:
+* To open the web GUI for using Teaser in your browser, run:
 ```
 ./server.py
 ```
 
-For more information on the (local) web interface, see [[Web-Interface|Web Interface]].
+For more information on how to start the web GUI, see [[Web-Interface|Web Interface]].
 
