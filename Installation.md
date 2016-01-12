@@ -1,4 +1,4 @@
-For advanced users we recommend installing Teaser directly on your PC or cluster. This is required for adding new reference genomes, parameter sets or mappers. The [[Virtual Machine Image|Virtual Machine Image]] can be used as an alternative to the installation. Teaser is bundled with an installation script that will download and install a [[pre-installed|Preconfigured Mappers]] set of read mappers and read simulators.
+For advanced users we recommend installing Teaser directly on your PC or cluster. This is required for adding new reference genomes, parameter sets or mappers. The [[Virtual Machine Image|Virtual Machine Image]] can be used as an alternative to the installation. Teaser is bundled with an installation script that will download and install a [[pre-configurated|Preconfigured Mappers]] set of read mappers and read simulators.
 
 ### Requirements:
 * UNIX-like Operating System
