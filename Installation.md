@@ -2,7 +2,7 @@ For advanced users we recommend installing Teaser directly on your PC or cluster
 
 ### Requirements:
 * UNIX-like Operating System
-* Python 2.x
+* Python 2.x (should be in PATH as `python`)
 
 Packages that may need to be installed before downloading and installing Teaser:
 * python-pip
