@@ -2,7 +2,7 @@
 To add a new genome for benchmarking with Teaser, copy the uncompressed `.fa`/`.fasta` file in the `references` directory. 
 
 ##Benchmarking mappers on the new genome
-* In the Web GUI, the newly added reference should show up on the data set creation page after reloading the page.
+* In the Web GUI, the newly added reference will show up on the data set creation page after reloading the page.
 * In manual data set configuration, the `reference:` field is relative to the `reference` directory and should be set to the name of the added FASTA file. 
 
 ##Precomputed Index Files
