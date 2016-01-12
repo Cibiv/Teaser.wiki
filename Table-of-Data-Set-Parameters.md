@@ -11,6 +11,7 @@ read_count      | (Calculated)     | Calculated based on subsampling parameters.
 coverage        | 1                | Multiplier for read count
 paired          | No               | Library is paired-end?
 insert_size     | 500              | Inner distance in base pairs between the outer ends of both reads in a pair
+insert_size_error     | 50              | Standard deviation for insert size
 mutation_rate   | 0.001            | Overall rate of mutations (0-1)
 mutation_indel_frac | 0.3          | Fraction of overall mutations that are indels - the rest are SNPs.
 mutation_indel_avg_len | 1         | Average length for indels in base pairs
