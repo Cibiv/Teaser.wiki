@@ -39,7 +39,7 @@ command_cleanup | Optional command for cleaning up mapper output. Default output
 
 ##Mapper Definition: Placeholders
 
-In the `command` fields in the mapper definition test-dependent values such as the path to reference sequence must be marked as placeholders in order for Teaser to replace them with the actual values for each test.
+In the fields in the mapper definition test-dependent values such as the path to reference sequence must be marked as placeholders in order for Teaser to replace them with the actual values for each test.
 
 Placeholder      | Description
 -----------------|-----------------------
