@@ -1,10 +1,10 @@
 Teaser can benchmark mappers for simulated and real data. The main difference is that for simulated data, Teaser uses the source position of each read as given by the simulator, as gold standard for evaluating if a read was mapped correctly. For simulated data, users can either choose to use the built-in simulation pipeline (Mason or DWGSIM) or to import a custom simulation.
 
 ##Simulated Data
-#Simulated by Teaser
+####Simulated by Teaser
 In this case, you set the simulation parameters and Teaser takes care of the rest.
 
-#Custom Simulation
+####Custom Simulation
 
 ##Real Data
 
