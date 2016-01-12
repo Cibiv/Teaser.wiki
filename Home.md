@@ -1,13 +1,13 @@
 # Quickstart
 Getting started with Teaser takes just a few minutes. This page shows recommended steps for beginners and advanced users.
 
-## Example Report
+## Browse an Example Report
 For every benchmark Teaser generates an interactive HTML report summarizing the accuracy and performance of each mapper. A good way to get an overview of some of the features of Teaser could be to browse such a report. For an example, here Teaser was used to test five mappers on a [D. melanogaster Ion Torrent resequencing](http://teaser.cibiv.univie.ac.at/static/dataset_gallery/D3_n.html).
 
-## Web Application
+## Test the Web Application
 To quickly get started with testing mappers for a personalized data set, Teaser is available as a public [web application](http://teaser.cibiv.univie.ac.at) that requires no registration.
 
-## Advanced Users: Virtual Machine Image
+## Intermediate Users: Install a Virtual Machine Image
 Using a local version of Teaser enables features such as adding new reference genomes, parameter sets, mappers and importing custom read data. We provide a ready-to-go installation as a virtual machine image in Open Virtualization Format (OVA).
 
 The Teaser virtual machine image is available for [download](http://www.cibiv.at/software/teaser/Teaser_current.ova) (2.4GB) from the CIBIV servers. The image is tested for compatibility with [VirtualBox](https://www.virtualbox.org/).
@@ -16,7 +16,7 @@ Please note that the memory limit of the machine may have to be adapted, especia
 
 The image contains a pre-installed default version of Teaser. Please consult the documentation in the [Github Wiki](https://github.com/Cibiv/Teaser/wiki) for details on the usage and extension.
 
-## Advanced Users: Installation
+## Advanced Users: Full Installation
 For advanced users we recommend installing Teaser directly on your computer. Using the virtual machine / installed version of Teaser enables features such as adding new reference genomes, parameter sets and mappers. Teaser is bundled with an installation script that will download and install a predefined set of read mappers and read simulators.
 
 Requirements:
