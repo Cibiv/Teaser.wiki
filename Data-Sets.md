@@ -10,4 +10,4 @@ Teaser is in principle compatible with any simulator that outputs reads in `.fas
 ##B. Real Data
 
 ##Configuring Data Sets
-Simulated, custom simulated and real data sets can be created and imported using the [[web interface||Web Browser Interface]]. Alternatively, you can define them in YAML [[configuration files|Configuring Data Sets]].
+Simulated, custom simulated and real data sets can be created and imported using the [[web interface||Web-Browser-Interface]]. Alternatively, you can define them in YAML [[configuration files|Configuring Data Sets]].
