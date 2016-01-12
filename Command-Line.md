@@ -1,4 +1,4 @@
-Teaser is controlled using [YAML](http://yaml.org/) configuration files. In the configuration files, data sets, mappers and parameter settings are defined, and the evaluation process can be adapted. The Teaser web interface provides a graphical interface for the creation of configuration files. 
+Unless using the Web GUI, Teaser is controlled using [YAML](http://yaml.org/) configuration files. In the configuration files, data sets, mappers and parameter settings are defined, and the evaluation can be adapted.
 
 This page shows how to run Teaser from the command line and gives an introduction and examples for creating configuration files. 
 
