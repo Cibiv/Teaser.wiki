@@ -31,9 +31,9 @@ If any errors occur, the script will list all items that failed to install. If c
 
 For more information on running Teaser from the command line, see [[Command Line|Command-Line]].
 
-* To open the web GUI for using Teaser in your browser, run:
+* To start the local web server which allows using Teaser in your browser, run:
 ```
 ./server.py
 ```
 
-For more information on how to start the web GUI, see [[Web Interface|Web-Interface]].
+For more information on how to use the web browser interface, see [[Web Interface|Web-Interface]].
