@@ -20,8 +20,10 @@ cd Teaser
 ./install.py
 ```
 
+If any errors occur, the script will list all items that failed to install. If compilation for a mapper or simulator failed, it may be worth trying to manually download/compile it and place the executable files in the expected path in the `software` directory (The expected locations of mapper executable files can be found in the `setups/base_mappers.yaml` file).  
+
 ###Example Usage:
-* To test if everything is working, you can try benchmarking mappers for a pre-defined E. coli dataset using the following command:
+* To test if everything is working after the installation, you can try benchmarking mappers for a pre-defined E. coli dataset using the following command:
 
 ```
 ./teaser.py example_ecoli.yaml
