@@ -2,9 +2,10 @@ Teaser can benchmark mappers for simulated and real data. The main difference is
 
 ##A. Simulated Data
 ###Simulated by Teaser
-In this case, you set the simulation parameters and Teaser takes care of the rest.
+In this case, you set the simulation parameters and Teaser takes care of the simulation itself.
 
 ###Custom Simulation
+Teaser is in principle compatible with any simulator that outputs reads in `.fastq` format and gold standard alignments in `.sam` format. The `.sam` file should contain a row for each read, with query name, flags, chromosome and position set accordingly. 
 
 ##B. Real Data
 
