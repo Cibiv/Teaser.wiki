@@ -1,0 +1,21 @@
+For advanced users we recommend installing Teaser directly on your computer. Using the virtual machine / installed version of Teaser enables features such as adding new reference genomes, parameter sets and mappers. Teaser is bundled with an installation script that will download and install a predefined set of read mappers and read simulators.
+
+Requirements:
+* UNIX-like Operating System
+* Python 2.x
+
+Packages that may need to be installed before downloading and installing Teaser:
+* python-pip
+* python-dev
+
+Packages that may be needed for the automatic building of mapper binaries:
+* build-essentials (gcc,g++,etc.)
+* cmake
+* zlib
+
+Installation:
+```
+git clone https://github.com/Cibiv/Teaser.git
+cd Teaser
+./install.py
+```
