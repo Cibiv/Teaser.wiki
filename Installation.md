@@ -29,11 +29,11 @@ If any errors occur, the script will list all items that failed to install. If c
 ./teaser.py example_ecoli.yaml
 ```
 
-For more information on running Teaser from the command line, see [[Command Line|Command-Line]].
+(For more information on running Teaser from the command line, see [[Command Line|Command-Line]]).
 
 * To start the local web server which allows using Teaser in your browser, run:
 ```
 ./server.py
 ```
 
-For more information on how to use the web browser interface, see [[Web Browser Interface|Web-Browser-Interface]].
+(For more information on how to use the web browser interface, see [[Web Browser Interface|Web-Browser-Interface]]).
