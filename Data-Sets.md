@@ -11,4 +11,4 @@ Teaser is in principle compatible with any simulator that outputs reads in `.fas
 When benchmarking real read data, Teaser first samples reads from the supplied `.fastq` file(s). It then evaluates mapped rate (percent) and performance for each mapper. Of course, correctness of alignments cannot be evaluated for real data. Place real read data files in the `import` directory.
 
 ##Configuring Data Sets
-Simulated, custom simulated and real data sets can be created and imported using the [web interface](https://github.com/Cibiv/Teaser/wiki/Web-Browser-Interface). Alternatively, you can define them in YAML [[configuration files|Configuring Data Sets]].
+Simulated, custom simulated and real data sets can be created/imported using the [web interface](https://github.com/Cibiv/Teaser/wiki/Web-Browser-Interface). Alternatively, you can define them in YAML [[configuration files|Configuring Data Sets]].
