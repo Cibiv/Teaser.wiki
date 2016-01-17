@@ -12,7 +12,7 @@ Individual or collections of parameter sets should be stored in YAML files with 
 ##Using Parameter Sets: Web Interface
 See [[Web Browser Interface]] for general information.
 
-To test individual parameter sets using the Teaser web interface, simply choose them from the dropdown list in the "Evaluation" step. The web interface must be restarted in order for newly added parameter sets to appear.
+To test individual parameter sets using the web interface, simply choose them from the dropdown list in the "Evaluation" step. The web interface must be restarted in order for newly added parameter sets to appear.
 
 ##Using Parameter Sets: Command-Line
 See [[Command Line]] for general information.
@@ -35,7 +35,7 @@ Parameter sets are defined as subsections of the ``parameters`` section in confi
 
 ###Pre-defined combinations
 
-Here, you supply a simple flat list of strings which are separately added to the command line arguments of the mapper.
+Here, you supply the different combinations as a simple flat list of strings which are directly added to the command line arguments of the mapper. We encourage users to share their personal parameter sets, which we will then make publicly available for others to download. In order for your parameter set to be automatically loaded, it should be named according to the ``parameter_x.yaml`` pattern and be placed in the `Teaser/setups` directory.
 
 ```
 #In this section, additional parameter sets are defined.
@@ -57,13 +57,7 @@ parameters:
 
 ###Enumerating Combinations
 
-Here, you supply a list of values each for a number of parameters. Teaser then enumerates all possible combinations of these parameters. 
-
-####Value Ranges
-
-Instead of supplying single numbers, a value range for a parameter can be defined in terms of `min`, `max` and `step`.
-
-
+Here supply a set of values each, for a number of parameters. Teaser will then test the mappers on all possible combinations of these parameters. 
 
 ```
 parameters:
@@ -74,7 +68,7 @@ parameters:
       #In the 'generate' subsection of a parameter set, Teaser expects a list of parameters (in this case -D, -R and -L) and
       #for each parameter again a list of values that should be tested.
       #In the end, Teaser will enumerate and evaluate the mapper for all possible combinations of parameter values. (in this case 3*3*3=27 combinations)
-      #ie.: -D 5 -R 1 -L 15, -D 5 -R 1 -L 30, etc.
+      #e.g.: -D 5 -R 1 -L 15, -D 5 -R 1 -L 30, etc.
       generate: 
         -
          - "-D 5"
@@ -92,6 +86,12 @@ parameters:
          - "-L 30"
 
 ```
+
+####Value Ranges
+
+Instead of supplying single numbers, a value range for each parameter can be defined in terms of `min`, `max` and `step`.
+
+```
 parameters:
     ngm_sensitivity:
        title: NGM Sensitivity Range
@@ -100,5 +100,3 @@ parameters:
          #Range definition: ["Parameter", min, max, step]
          - ["-s", 0.1, 0.9, 0.1]
 ```
-
-We encourage users to share their personal parameter sets, which we will then make publicly available for others to download. In order for your parameter set to be automatically loaded, it should be named according to the ``parameter_x.yaml`` pattern and be placed in the `Teaser/setups` directory.
