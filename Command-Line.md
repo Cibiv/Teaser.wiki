@@ -1,4 +1,4 @@
-This page explains how to run Teaser from the command-line. This may be preferred for some users, e.g. when working with a cluster.
+This page explains how to run Teaser from the command-line. This may be preferable for some users, e.g. when working with a cluster or wanting to test multiple data sets at once.
 
 If you choose not to use the [[Web Browser Interface|Web Browser Interface]], you can create benchmarks using a [YAML](http://yaml.org/) configuration file and execute them with the command-line version of Teaser. In the configuration file you define data sets, mappers and parameter settings, and can adapt the evaluation itself.
 
