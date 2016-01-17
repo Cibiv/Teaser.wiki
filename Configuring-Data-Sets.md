@@ -1,4 +1,4 @@
-**Note:** This page is about defining data sets manually in the Teaser configuration. For most cases, we suggest using the graphical [[web interface|Web Browser Interface]] instead. The web interface can also be used to only generate the desired configuration file, which can then be moved and executed on any other machine.
+**Note:** This page is about defining [[data sets|Data Sets]] manually in the Teaser configuration. For most cases, we suggest using the graphical [[web interface|Web Browser Interface]] instead. The web interface can also be used to only generate the desired configuration file, which can then be moved and executed on any other machine.
 
 ##Overview
 This page shows examples for configuration files that define various data sets. Configuration files should be placed in the `setups` directory and have a `.yaml` file extension.
