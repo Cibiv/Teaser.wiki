@@ -1,4 +1,4 @@
-If you choose not to use the [[Browser GUI|Browser GUI]], Teaser is controlled using [YAML](http://yaml.org/) configuration files. In the configuration files, data sets, mappers and parameter settings are defined, and the evaluation can be adapted.
+If you choose not to use the [[Web Browser Interface|Web Browser Interface]], Teaser is controlled using [YAML](http://yaml.org/) configuration files. In the configuration files, data sets, mappers and parameter settings are defined, and the evaluation can be adapted.
 
 This page shows how to run Teaser from the command line and gives an introduction and examples for creating configuration files. 
 
