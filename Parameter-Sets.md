@@ -1,6 +1,6 @@
 Read mappers usually have a large number of command-line parameters, that can be used to fine-tune algorithms and influence results. However, the effect of changes in the values of these parameters are hard to understand.
 
-Mapper parameter allow simultaneously benchmarking the performance of a mapper for multiple parameter combinations. This can help to get a better understanding of the effect of changing certain parameter values, or to optimize mappers for accuracy and speed.
+Parameter sets in Teaser allow simultaneously benchmarking the performance of a mapper for multiple parameter combinations. This can help to get a better understanding of the effect of changing certain parameter values, or to optimize mappers for accuracy and speed.
 
 A parameter set essentially consists of:
 * A list of parameters that should be varied
@@ -10,7 +10,7 @@ A parameter set essentially consists of:
 Individual or collections of parameter sets should be stored in YAML files with names matching the pattern ``parameter_<name>.yaml``, ``<name>`` being a short descriptive name. In order to add a parameter set file to Teaser, simply copy the file into the ``setups`` directory.
 
 ##Using Parameter Sets: Web Interface
-See [[Web Interface]] for general information.
+See [[Web Browser Interface]] for general information.
 
 To test individual parameter sets using the Teaser web interface, simply choose them from the dropdown list in the "Evaluation" step. The web interface must be restarted in order for newly added parameter sets to appear.
 
@@ -31,11 +31,11 @@ test_parameters:
 ```
 
 ##Creating new Parameter Sets
-Parameter sets are defined as subsections of the ``parameters`` section in configuration files. Two ways of defining a parameter set exist: Either a flat list of values, or a list of values for single parameters, which is used to enumerate all possible combinations. The example below shows the definition of two parameter sets for the Bowtie 2 mapper.
+Parameter sets are defined as subsections of the ``parameters`` section in configuration files. Two ways of defining a parameter set exist.
 
-The example `ngm_sensitivity` on the bottom shows how the range of values for a parameter can be defined in terms of `min`, `max` and `step`.
+###Pre-defined combinations
 
-In order for your parameter set to be automatically loaded, it should be named according to the ``parameter_x.yaml`` pattern and be placed in the `Teaser/setups` directory. We encourage users to share their personal parameter sets, which we will then make publicly available for others to download.
+Here, you supply a simple flat list of strings which are separately added to the command line arguments of the mapper.
 
 ```
 #In this section, additional parameter sets are defined.
@@ -55,6 +55,18 @@ parameters:
         - "--sensitive-local"
         - "--very-sensitive-local"
 
+###Enumerating Combinations
+
+Here, you supply a list of values each for a number of parameters. Teaser then enumerates all possible combinations of these parameters. 
+
+####Value Ranges
+
+Instead of supplying single numbers, a value range for a parameter can be defined in terms of `min`, `max` and `step`.
+
+
+
+```
+parameters:
    bowtie2_exhaustive:
       title: Exhaustive
       mapper: bowtie2
@@ -79,6 +91,8 @@ parameters:
          - "-L 20"
          - "-L 30"
 
+```
+parameters:
     ngm_sensitivity:
        title: NGM Sensitivity Range
        mapper: ngm
@@ -86,3 +100,5 @@ parameters:
          #Range definition: ["Parameter", min, max, step]
          - ["-s", 0.1, 0.9, 0.1]
 ```
+
+We encourage users to share their personal parameter sets, which we will then make publicly available for others to download. In order for your parameter set to be automatically loaded, it should be named according to the ``parameter_x.yaml`` pattern and be placed in the `Teaser/setups` directory.
