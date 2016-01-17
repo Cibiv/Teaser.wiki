@@ -1,4 +1,6 @@
-Read mappers usually have a large number of command-line parameters, that can be used to fine-tune algorithms and influence results. However, the effect of changes in the values of these parameters are hard to understand. Mapper parameter sets allow simultaneously benchmarking the performance of a mapper for multiple parameter combinations. This can help to get a better understanding of the effect of changing certain parameter values, or to optimize mappers for accuracy and speed.
+Read mappers usually have a large number of command-line parameters, that can be used to fine-tune algorithms and influence results. However, the effect of changes in the values of these parameters are hard to understand.
+
+Mapper parameter allow simultaneously benchmarking the performance of a mapper for multiple parameter combinations. This can help to get a better understanding of the effect of changing certain parameter values, or to optimize mappers for accuracy and speed.
 
 A parameter set essentially consists of:
 * A list of parameters that should be varied
@@ -8,9 +10,11 @@ A parameter set essentially consists of:
 Individual or collections of parameter sets should be stored in YAML files with names matching the pattern ``parameter_<name>.yaml``, ``<name>`` being a short descriptive name. In order to add a parameter set file to Teaser, simply copy the file into the ``setups`` directory.
 
 ##Using Parameter Sets: Web Interface
+See [[Web Interface]] for general information.
+
 To test individual parameter sets using the Teaser web interface, simply choose them from the dropdown list in the "Evaluation" step. The web interface must be restarted in order for newly added parameter sets to appear.
 
-##Using Parameter Sets: Command-Line mode
+##Using Parameter Sets: Command-Line
 See [[Command Line]] for general information.
 
 ``./teaser.py my_benchmark.yaml -lp`` will list the available parameter sets.
@@ -18,7 +22,7 @@ See [[Command Line]] for general information.
 ``./teaser.py my_benchmark.yaml -p bowtie2_presets,bowtie2_exhaustive`` will test Bowtie 2 using two parameter sets for the data sets defined in ``my_benchmark.yaml``.
 
 ##Using Parameter Sets: In Benchmark Configuration
-The list of parameter sets that should be executed can alternatively be set directly in the benchmark configuration, using the ``test_parameters`` field. For example, in case of the Bowtie 2 example parameter sets, add the following lines to the end of your benchmark configuration file:
+The parameter sets that should be tested can alternatively be chosen in the benchmark configuration, using the ``test_parameters`` field. For example, in case of the Bowtie 2 example parameter sets, add the following lines to your benchmark configuration file:
  
 ```
 test_parameters:
