@@ -3,13 +3,18 @@ This page shows how to run Teaser from the command-line. This may be preferred f
 If you choose not to use the [[Web Browser Interface|Web Browser Interface]], you can create benchmarks using a [YAML](http://yaml.org/) configuration file and execute them with the command-line version of Teaser. In the configuration file you define data sets, mappers and parameter settings, and can adapt the evaluation itself.
 
 ##Benchmark Configuration File
-you can create benchmarks using a [YAML](http://yaml.org/) configuration file and execute them with the command-line version of Teaser. In the configuration file you define data sets, mappers and parameter settings, and can adapt the evaluation itself. We recommend placing configuration files in the `Teaser/setups` directory.
+Teaser expects configuration files to be placed in the `setups` directory. To see how the various aspects of Teaser are controlled in a benchmark configuration file, see the following pages:
 
+[[Configuring Data Sets|Configuring Data Sets]]
+[[Mappers|Mappers]]
+[[Parameter Sets|Parameter Sets]]
 
 ##Running Teaser from the Command Line
 To run Teaser from the command line, you need to supply the benchmark configuration file as argument:
 
-```./teaser.py my_configuration.yaml```
+```./teaser.py example_ecoli.yaml```
+
+Where `example_ecoli.yaml` is the name of your benchmark configuration file.
 
 The default directory for benchmark results is `reports`.
 Simulated read data and intermediate files will be placed in the `tests_generated` directory.
