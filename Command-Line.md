@@ -1,4 +1,4 @@
-If you choose not to use the [[Web Browser Interface|Web Browser Interface]], Teaser is controlled using [YAML](http://yaml.org/) configuration files. In the configuration files, data sets, mappers and parameter settings are defined, and the evaluation can be adapted.
+If you choose not to use the [[Web Browser Interface|Web Browser Interface]], you can alternatively create benchmarks using a [YAML](http://yaml.org/) configuration file. In the configuration file you define data sets, mappers and parameter settings, and can adapt the evaluation itself.
 
 This page shows how to run Teaser from the command line and gives an introduction and examples for creating configuration files. 
 
@@ -11,7 +11,7 @@ We recommend placing configuration files in the `Teaser/setups` directory.
 
 Teaser will by default place results in the `Teaser/reports` directory.
 
-Teaserr will by default place simulated read data and intermediate files in the `Teaser/tests_generated` directory.
+Teaser will by default place simulated read data and intermediate files in the `Teaser/tests_generated` directory.
 
 ## Example: Defining a Simple Data Set
 This example shows a configuration file for benchmarking a simulated data set. Given this configuration, Teaser will automatically simulate reads, evaluate mappers and generate a report. For details on how to define and import simulated or real data sets, see [[Defining Data Sets]]. Further, the [[Table of Data Set Parameters]] page contains a list of parameters for the built-in simulation provided by Teaser.
