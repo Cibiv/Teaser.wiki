@@ -54,6 +54,7 @@ parameters:
         - "--fast-local"
         - "--sensitive-local"
         - "--very-sensitive-local"
+```
 
 ###Enumerating Combinations
 
