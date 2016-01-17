@@ -1,17 +1,18 @@
-If you choose not to use the [[Web Browser Interface|Web Browser Interface]], you can alternatively create benchmarks using a [YAML](http://yaml.org/) configuration file. In the configuration file you define data sets, mappers and parameter settings, and can adapt the evaluation itself.
+This page shows how to run Teaser from the command-line. This may be preferred for some users, e.g. when working with a cluster.
 
-This page shows how to run Teaser from the command line and gives an introduction and examples for creating configuration files. 
+If you choose not to use the [[Web Browser Interface|Web Browser Interface]], you can create benchmarks using a [YAML](http://yaml.org/) configuration file and execute them with the command-line version of Teaser. In the configuration file you define data sets, mappers and parameter settings, and can adapt the evaluation itself.
 
-## Running Teaser
-To run Teaser, use the name of a configuration file as command-line parameter:
+##Benchmark Configuration File
+you can create benchmarks using a [YAML](http://yaml.org/) configuration file and execute them with the command-line version of Teaser. In the configuration file you define data sets, mappers and parameter settings, and can adapt the evaluation itself. We recommend placing configuration files in the `Teaser/setups` directory.
+
+
+##Running Teaser from the Command Line
+To run Teaser from the command line, you need to supply the benchmark configuration file as argument:
 
 ```./teaser.py my_configuration.yaml```
 
-We recommend placing configuration files in the `Teaser/setups` directory.
-
-Teaser will by default place results in the `Teaser/reports` directory.
-
-Teaser will by default place simulated read data and intermediate files in the `Teaser/tests_generated` directory.
+The default directory for benchmark results is `reports`.
+Simulated read data and intermediate files will be placed in the `tests_generated` directory.
 
 ## Example: Defining a Simple Data Set
 This example shows a configuration file for benchmarking a simulated data set. Given this configuration, Teaser will automatically simulate reads, evaluate mappers and generate a report. For details on how to define and import simulated or real data sets, see [[Defining Data Sets]]. Further, the [[Table of Data Set Parameters]] page contains a list of parameters for the built-in simulation provided by Teaser.
