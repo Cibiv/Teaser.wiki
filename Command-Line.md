@@ -6,6 +6,7 @@ Benchmarks are defined as a [YAML](http://yaml.org/) configuration file. In this
 * [[Configuring Data Sets|Configuring Data Sets]]
 * [[Mappers|Mappers]]
 * [[Parameter Sets|Parameter Sets]]
+* [[Example Configurations|Example Configurations]]
 
 ##Running Teaser from the Command Line
 To run Teaser from the command line, you need to supply the benchmark configuration file as argument:
