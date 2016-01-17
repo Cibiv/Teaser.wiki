@@ -1,7 +1,7 @@
 This page explains how to run Teaser from the command-line. This may be preferable to the [[web interface|Web Browser Interface]] for some users, e.g. when working with a cluster or testing multiple data sets at once.
 
 ##Benchmark Configuration File
-You can define benchmarks in a [YAML](http://yaml.org/) configuration file. In this file you define data sets, mappers and parameter settings, and can adapt the evaluation itself. Teaser expects configuration files to be placed in the `setups` directory. To see how the various aspects of Teaser are controlled in a benchmark configuration file, see the following pages:
+Benchmarks are defined as a [YAML](http://yaml.org/) configuration file. In this file you define data sets, mappers and parameter settings, and can adapt the evaluation itself. Teaser expects configuration files to be placed in the `setups` directory. To see how the various aspects of Teaser are controlled in a benchmark configuration file, see the following pages:
 
 * [[Configuring Data Sets|Configuring Data Sets]]
 * [[Mappers|Mappers]]
