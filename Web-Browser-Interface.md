@@ -1,4 +1,4 @@
-The web browser interface can be started locally and is sufficient for most tasks, including benchmarking newly added reference genomes, mappers and parameter sets.
+The web browser interface can be started locally and is sufficient for most tasks, including benchmarking newly added reference genomes, mappers and parameter sets. Using a local server, you can create and view benchmarks without having to work with any configuration files.
 
 To start the web browser interface, execute the following command in the main Teaser directory:
 ```
