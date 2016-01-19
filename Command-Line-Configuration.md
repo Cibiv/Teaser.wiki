@@ -6,10 +6,7 @@ This page shows examples for benchmark configuration files that define different
 ##Built-in Simulation
 For a list of available simulation parameters, see [[Table of Simulation Parameters]].
 
-###Configuration
-To add a simulated data set, add a new subsection to the teaser:tests section in the configuration file: 
-
-###Example
+###Example Configuration File
 ```
 include:
   - base_teaser
@@ -44,10 +41,7 @@ To important a custom simulation, Teaser requires read file(s) in FASTQ format, 
 
 Teaser does not apply subsampling to custom simulations. Read files will be imported directly.
 
-###Configuration
-Set the `type` field of the data set to `simulated_custom`. The field `import_read_files` must be a list of the absolute paths to either one or two FASTQ files (based on the value of the `paired` field which may be either `Yes` or `No`). The field `import_gold_standard_file` must be set to the absolute path of the SAM file containing the simulated source positions for each read. Teaser will create copies of these files during the import process.
-
-###Example
+###Example Configuration File
 ```
 include:
   - base_teaser
@@ -71,15 +65,12 @@ teaser:
          import_gold_standard_file: /path/to/my/alignments.sam
 ```
 
-Running Teaser using this benchmark configuration will cause the data set to be imported and evaluated.
+Running Teaser using this benchmark configuration will cause the data sets to be imported and evaluated. The field `import_read_files` must be a list of the absolute paths to either one or two FASTQ files (based on the value of the `paired` field which may be either `Yes` or `No`). The field `import_gold_standard_file` must be set to the absolute path of the SAM file containing the simulated source positions for each read. Teaser will create copies of these files during the import process.
 
 ##Real Read Data
 For real read data, Teaser cannot evaluate correctness of alignments. However, the mapped percentage of reads and performance metrics are available and may be useful for a comparison with results from a simulation. See [[Data Sets]] for more information on how we evaluate real data sets.
 
-###Configuration
-Set the `type` field of the data set to `real`, the `import_read_files` to a list containing the absolute paths to either one or two FASTQ files (the `paired` field must be set to `Yes` or `No` accordingly). By default, Teaser will automatically sample a number of reads from the input.
-
-###Example
+###Example Configuration
 ```
 include:
   - base_teaser
@@ -122,4 +113,4 @@ teaser:
          import_read_files: [/path/to/my/reads_1.fastq,/path/to/my/reads_2.fastq]
 ```
 
-Running Teaser using this benchmark configuration will cause the real read data sets to be imported and evaluated.
+Running Teaser using this benchmark configuration will cause the real read data sets to be imported and evaluated. Set the `type` field of the data set to `real`, the `import_read_files` to a list containing the absolute paths to either one or two FASTQ files (the `paired` field must be set to `Yes` or `No` accordingly). By default, Teaser will automatically sample a number of reads from the input.
