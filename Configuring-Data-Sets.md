@@ -1,10 +1,10 @@
 **Note:** This page is about defining [[data sets|Data Sets]] manually in the benchmark configuration file. For most cases, we suggest using the graphical [[web interface|Web Browser Interface]] instead. The web interface generates benchmark configuration files automatically, which are then stored in the `setups_generated` directory and can be shared and used on other machines.
 
 ##Overview
-This page shows examples for benchmark configuration files that define various data sets. Configuration files should be placed in the `setups` directory and have a `.yaml` file extension.
+This page shows examples for benchmark configuration files that define different types of data sets supported by Teaser. Configuration files should be placed in the `setups` directory and have a `.yaml` file extension. For detailed information on data set types and evaluation, see [[Data Sets]].
 
 ##Built-in Simulation
-The built-in simulation of Teaser allows defining a data set through a number of parameters such as sequencing platform, read length and mutation rates. Internally, Mason and DWGSIM are used as simulators. See [[Data Sets]] for more information on how we simulate and evaluate data sets.
+For a list of available simulation parameters, see [[Table of Simulation Parameters]].
 
 ###Configuration
 To add a simulated data set, add a new subsection to the teaser:tests section in the configuration file: 
