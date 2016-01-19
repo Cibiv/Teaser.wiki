@@ -37,6 +37,8 @@ command          | Command for mapping single-end reads
 command_multi_read_files | Command for mapping paired-end reads
 command_cleanup | Optional command for cleaning up mapper output. Default output files are automatically removed by Teaser.
 
+The command line calls in the `command` fields are executed in a shell environment.
+
 ##Mapper Definition: Placeholders
 
 In the fields in the mapper definition test-dependent values such as the path to reference sequence must be marked as placeholders in order for Teaser to replace them with the actual values for each test.
@@ -49,7 +51,6 @@ Placeholder      | Description
 (o)              | Output filename (.sam)
 (t)              | Allowed thread count
 (x)              | Additional parameters
-
 
 ##Example Mapper Definition: BWA
 
