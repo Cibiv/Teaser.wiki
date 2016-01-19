@@ -43,7 +43,7 @@ In the fields in the mapper definition test-dependent values such as the path to
 
 Placeholder      | Description
 -----------------|-----------------------
-(b) / (b1),(b2),... | Mapper binary path
+(b) / (b1),(b2),... | Mapper binary path(s)
 (r)              | Reference sequence filename (.fasta)
 (q) / (q1),(q2)  | Query (reads) filename (.fastq)
 (o)              | Output filename (.sam)
