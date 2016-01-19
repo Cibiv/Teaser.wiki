@@ -23,13 +23,16 @@ While most aspects of Teaser are controlled through the configuration file, ther
 
 Parameter | Description
 ----------| -----------
--m        | Comma-separated list of read mappers to test (overwrites configuration ``test_mappers`` field)
--p        | Comma-separated list of parameter sets to test (overwrites configuration ``test_parameters`` field)
--lm       | List available read mappers and exit
--lp       | List available parameter sets and exit
--fg       | Override existing data sets. Used to apply changes to an already existing data set
--fr       | Force running all mappers for all data sets, even if cached results exist
--mcpu     | Measure CPU time instead of wall-clock time for mappers
--er       | Export analysis results for every read as CSV
+--mappers        | Comma-separated list of read mappers to test (overwrites configuration ``test_mappers`` field)
+--parameters        | Comma-separated list of parameter sets to test (overwrites configuration ``test_parameters`` field)
+--listmappers       | List available read mappers and exit
+--listparameters       | List available parameter sets and exit
+--forcegen | Override existing data sets. Use this to update data sets after changing simulation parameters.
+--forcerun | Force re-evaluating all mappers, even if cached results exist
+--measurecputime | Measure CPU time of mappers (default: wall-clock time)
+--threads | Mapper thread count (default: set in configuration)
+--exportreads | Export per-read analysis results as CSV
+--nocleanup | Keep mapper output (SAM) files after evaluating
+--reportname | Overwrite subdirectory for the report
 
 For a full list of available command-line options, run Teaser with `./teaser.py --help`.
