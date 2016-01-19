@@ -9,4 +9,6 @@ Alternatively, the command `python server.py` may be used.
 
 In order to access the web interface, open the following URL in a web browser of your choice: `http://localhost:8888`. In case the web interface was started on another machine, replace `localhost` with the hostname of that machine.
 
+After navigating to the URL above, the Teaser start page should appear. Click on "Start a mapper benchmark now" to open the mask which will first allow you to define or import your data, configure and finally start mapper evaluation.
+
 Reports for finished benchmarks are also accessible via the web interface.
