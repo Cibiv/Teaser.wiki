@@ -7,7 +7,7 @@ This page shows examples for configuration files that define various data sets. 
 The built-in simulation of Teaser allows defining a data set through a number of parameters such as sequencing platform, read length and mutation rates. Internally, Mason and DWGSIM are used as simulators.
 
 ###Configuration
-To add a simulated data set, add a new subsection to the teaser.tests section in the configuration file. The type field is by default already set to `simulated_teaser`.
+To add a simulated data set, add a new subsection to the teaser:tests section in the configuration file: 
 
 ###Example
 ```
