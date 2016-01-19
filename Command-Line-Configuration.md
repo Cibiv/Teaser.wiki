@@ -1,6 +1,6 @@
 **Note:** This page is about defining [[data sets|Data Sets]] manually in the benchmark configuration file. For most cases, we suggest using the graphical [[web interface|Web Browser Interface]] instead. The web interface generates benchmark configuration files automatically, which are then stored in the `setups_generated` directory and can be shared and used on other machines.
 
-##Overview
+##Defining Data Sets
 This page shows examples for benchmark configuration files that define different types of data sets supported by Teaser. Configuration files should be placed in the `setups` directory and have a `.yaml` file extension. For detailed information on data set types and evaluation, see [[Data Sets]].
 
 ##Built-in Simulation
