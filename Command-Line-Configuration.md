@@ -3,10 +3,10 @@
 ##Defining Data Sets
 This page shows examples for benchmark configuration files that define different types of data sets supported by Teaser. Configuration files should be placed in the `setups` directory and have a `.yaml` file extension. For detailed information on data set types and evaluation, see [[Data Sets]].
 
-##Built-in Simulation
+###Built-in Simulation
 For a list of available simulation parameters, see [[Table of Simulation Parameters]].
 
-###Example Configuration File
+####Example Configuration File
 ```
 include:
   - base_teaser
@@ -36,12 +36,12 @@ evaluation:
 
 Running Teaser using this benchmark configuration will cause the data set to be generated and evaluated.
 
-##Custom Simulation
+###Custom Simulation
 To important a custom simulation, Teaser requires read file(s) in FASTQ format, and the gold standard file in SAM format. The gold standard file should contain an entry for each read, most importantly having the RNAME and POS fields set to the simulated source position. See [[Data Sets]] for more information on how we evaluate simulated data sets.
 
 Teaser does not apply subsampling to custom simulations. Read files will be imported directly.
 
-###Example Configuration File
+####Example Configuration File
 ```
 include:
   - base_teaser
@@ -67,10 +67,10 @@ teaser:
 
 Running Teaser using this benchmark configuration will cause the data sets to be imported and evaluated. The field `import_read_files` must be a list of the absolute paths to either one or two FASTQ files (based on the value of the `paired` field which may be either `Yes` or `No`). The field `import_gold_standard_file` must be set to the absolute path of the SAM file containing the simulated source positions for each read. Teaser will create copies of these files during the import process.
 
-##Real Read Data
+###Real Read Data
 For real read data, Teaser cannot evaluate correctness of alignments. However, the mapped percentage of reads and performance metrics are available and may be useful for a comparison with results from a simulation. See [[Data Sets]] for more information on how we evaluate real data sets.
 
-###Example Configuration
+####Example Configuration
 ```
 include:
   - base_teaser
