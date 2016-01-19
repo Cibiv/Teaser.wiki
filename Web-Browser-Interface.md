@@ -4,6 +4,9 @@ To start the web browser interface, execute the following command in the main Te
 ```
 ./server.py
 ```
+
+Alternatively, `python server.py` may be used.
+
 In order to access the web interface, open the following URL in a web browser of your choice: `http://localhost:8888`. In case the web interface was started on another machine, replace `localhost` with the hostname of that machine.
 
 Reports for finished benchmarks are also accessible via the web interface.
