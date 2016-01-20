@@ -13,6 +13,3 @@ Teaser comes with a graphical user interface in the from of a [[Web Browser Inte
 
 ##Adding Genomes, Parameter Sets and Mappers
 The main reason for using a local version (virtual machine image or installation) is the ability to further customize Teaser. Some of the customization options include adding new [[reference genomes|Reference Genome]], [[parameter sets|Parameter Sets]] and [[mappers|Mappers]].
-
-#License
-Teaser is made available under the MIT License.
