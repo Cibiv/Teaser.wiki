@@ -70,7 +70,7 @@ Running Teaser using this benchmark configuration will cause the data sets to be
 ###Real Read Data
 For real read data, Teaser cannot evaluate correctness of alignments. However, the mapped percentage of reads and performance metrics are available and may be useful for a comparison with results from a simulation. See [[Data Sets]] for more information on how we evaluate real data sets.
 
-####Example Configuration
+####Example Configuration File
 ```
 include:
   - base_teaser
