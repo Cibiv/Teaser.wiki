@@ -54,6 +54,8 @@ Placeholder      | Description
 
 ##Example Mapper Definition: BWA
 
+This example shows the configuration needed to benchmark the BWA mapper using Teaser. For a comprehensive list of examples, see the file `setups/base_mapper.yaml` which contains definitions for all mappers supported by default.
+
 ```
 mappers:
   bwa:
