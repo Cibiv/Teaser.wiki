@@ -9,11 +9,11 @@ For every benchmark Teaser generates an interactive HTML report summarizing the 
 ##Installation
 Using a local version of Teaser enables features such as adding new reference genomes, parameter sets, mappers and importing custom read data. We provide a ready-to-go installation as a [[virtual machine image|Virtual Machine Image]]. For installing Teaser directly (recommended), see [[Installation]].
 
-##Adapting Teaser: Adding new References, Parameter Sets and Mappers
-A main reason for using a local version (virtual machine image or installation) is the ability to further customize Teaser. Some of the customization options include adding new [[reference genomes|Reference Genome]], [[mappers|Mapper]] and [[parameter sets||Parameter Sets]].
-
 ##Usage
 Teaser comes with a graphical user interface in the from of a [[Web Browser Interface]]. For command-line usage see [[Command Line]] and [[Command Line Configuration]].
+
+##Adapting Teaser: Adding new References, Parameter Sets and Mappers
+The main reason for using a local version (virtual machine image or installation) is the ability to further customize Teaser. Some of the customization options include adding new [[reference genomes|Reference Genome]], [[mappers|Mapper]] and [[parameter sets||Parameter Sets]].
 
 #License
 Teaser is made available under the MIT License.
