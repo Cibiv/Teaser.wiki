@@ -1,4 +1,3 @@
-#Getting Started
 Getting started with Teaser takes just a few minutes. This page shows the steps to quickly get to your personalized mapper benchmark.
 
 ##Web Application and Benchmark Examples
