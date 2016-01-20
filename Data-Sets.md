@@ -16,4 +16,4 @@ When benchmarking real read data, Teaser first samples reads from the supplied `
 For further information on how we create and evaluates data sets, see the [Teaser publication](http://www.genomebiology.com/2015/16/1/235).
 
 ##Configuring Data Sets
-Simulated, custom simulated and real data sets can be created/imported using the [web interface](https://github.com/Cibiv/Teaser/wiki/Web-Browser-Interface). Alternatively, you can define them in YAML [[configuration files|Configuring Data Sets]].
+Simulated, custom simulated and real data sets can be created/imported using the [web interface](https://github.com/Cibiv/Teaser/wiki/Web-Browser-Interface). Alternatively, you can define them in [[configuration files|Command Line Configuration]].
