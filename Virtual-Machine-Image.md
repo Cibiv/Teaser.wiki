@@ -4,4 +4,4 @@ The Teaser virtual machine image is available for [download](http://www.cibiv.at
 
 Please note that the memory limit of the machine may have to be adapted, especially when mapping reads to large reference genomes.
 
-The image contains a pre-installed default version of Teaser. Please consult the pages in this wiki for details on how to use and extend it.
+The image contains a pre-installed default version of Teaser, which is documented in this wiki.
