@@ -3,6 +3,8 @@
 ##Defining Data Sets
 This page shows examples for benchmark configuration files that define different types of data sets supported by Teaser. Configuration files should be placed in the `setups` directory and have a `.yaml` file extension. For detailed information on data set types and evaluation, see [[Data Sets]].
 
+For more examples, we suggest browsing some configuration files in the `setups` directory.
+
 ###Built-in Simulation
 For a list of available simulation parameters, see [[Table of Simulation Parameters]].
 
@@ -13,7 +15,7 @@ include:
 
 teaser:
   tests:
-    my_customized_ecoli_dataset: #Internal name of the data set
+    my_customized_ecoli_dataset: #Name of your data set
        type: simulated_teaser
        reference: E_coli.fasta
        platform: illumina
