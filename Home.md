@@ -1,7 +1,7 @@
 #Getting Started
 Getting started with Teaser takes just a few minutes. This page shows recommended steps for beginners and advanced users.
 
-##Feature Overview: Web Application and Example Report
+##Web Application and Benchmark Examples
 To quickly get started with testing mappers for a personalized data set, Teaser is available as a public [web application](http://teaser.cibiv.univie.ac.at) that requires no registration.
 
 For every benchmark Teaser generates an interactive HTML report summarizing the accuracy and performance of each mapper. A good way to get an overview of some of the features of Teaser may be to browse such a report. For an example, here Teaser was used to test five mappers on a [D. melanogaster Ion Torrent resequencing](http://teaser.cibiv.univie.ac.at/static/dataset_gallery/D3_n.html).
