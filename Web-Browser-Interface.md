@@ -1,4 +1,4 @@
-The web browser interface can be started locally and is sufficient for most features of Teaser, including benchmarking newly added reference genomes, mappers and parameter sets. This allows you to create and view benchmarks without having to deal with configuration file creation.
+The web browser interface can be started locally and supports all main features including benchmarking custom reference genomes, mappers and parameter sets. This allows you to create and view benchmarks without having to deal with configuration file creation.
 
 To start the web browser interface, execute the following command in the main Teaser directory:
 ```
