@@ -28,6 +28,8 @@ If any errors occur, the script will list all items that failed to install. If c
 ```
 ./teaser.py example_ecoli.yaml
 ```
+Results will be placed in the `reports` directory.
+
 (For more information on running Teaser from the command line, see [[Command Line|Command-Line]]).
 
  
