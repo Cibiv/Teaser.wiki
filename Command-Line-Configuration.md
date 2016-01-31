@@ -5,7 +5,7 @@ This page shows examples for benchmark configuration files that define different
 
 For more examples, we suggest browsing some of the default configuration files in the `setups` directory. 
 
-To benchmark mappers on the data sets defined in a configuration file, run Teaser using `./teaser.py my_configuration.yaml`.
+After creating your configuration file, benchmark mappers on it using `./teaser.py <my_filename>.yaml`.
 
 ###Built-in Simulation
 For a list of available simulation parameters, see [[Table of Simulation Parameters]].
