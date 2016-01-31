@@ -11,4 +11,4 @@ In order to access the web interface, open the following URL in a web browser of
 
 After navigating to the URL above, the Teaser start page should appear. Click on "Start a mapper benchmark now" to open the mask which will first allow you to define or import your data, configure and finally start mapper evaluation.
 
-Reports for finished benchmarks are also accessible via the web interface.
+The benchmark reports themselves are also accessible via the web interface.
