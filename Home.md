@@ -3,7 +3,7 @@ Getting started with Teaser takes just a few minutes. This page shows the steps 
 ##Feature Tour
 To quickly get started with testing mappers for a personalized data set, Teaser is available as a public [web application](http://teaser.cibiv.univie.ac.at) that requires no registration.
 
-For every benchmark Teaser generates an interactive HTML report summarizing the accuracy and performance of each mapper. A good way to get an overview of some of the features of Teaser may be to browse such a report. For an example, here Teaser was used to test five mappers on [Illumina data for a Mouse resequencing experiment](http://teaser.cibiv.univie.ac.at/static/dataset_gallery/M2_n.html).
+For every benchmark Teaser generates an interactive HTML report summarizing the accuracy and efficiency of each mapper. A good way to get an overview of some of the features of Teaser may be to browse such a report. For an example, here Teaser was used to test five mappers on [Illumina data for a Mouse resequencing experiment](http://teaser.cibiv.univie.ac.at/static/dataset_gallery/M2_n.html).
 
 ##Installation
 Using a local version of Teaser enables features such as adding new reference genomes, parameter sets, mappers and importing custom read data. We provide a ready-to-go installation as a [[virtual machine image|Virtual Machine Image]]. For installing Teaser directly (recommended), see [[Installation]].
