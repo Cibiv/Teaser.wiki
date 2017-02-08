@@ -1,4 +1,4 @@
-For advanced users we recommend installing Teaser directly on your PC or cluster. This is required for adding new reference genomes, [[parameter sets|Parameter Sets]] or [[mappers|Mappers]]. The [[Virtual Machine Image|Virtual Machine Image]] can be used as an alternative to the installation. The included installation script `install.py` will download and compile a [[pre-configurated|Preconfigured Mappers]] set of read mappers and read simulators.
+For advanced users we recommend installing Teaser directly on your PC or cluster. This is required for adding new reference genomes, [[parameter sets|Parameter Sets]] or [[mappers|Mappers]]. The included installation script `install.py` will download and compile a [[pre-configurated|Preconfigured Mappers]] set of read mappers and read simulators.
 
 ### Requirements:
 * UNIX-like Operating System
