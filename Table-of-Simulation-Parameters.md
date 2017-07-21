@@ -1,6 +1,6 @@
 This page contains a list of parameters for creating data sets using the internal Teaser simulation pipeline.
 
-##General
+## General
 
 Parameter       | Default          | Description
 ----------------|------------------|---------------------------------
@@ -17,7 +17,7 @@ mutation_indel_frac | 0.3          | Fraction of overall mutations that are inde
 mutation_indel_avg_len | 1         | Average length for indels in base pairs
 error_rate_mult | 1                | Multiplier for overall sequencing error rate
 
-##Sampling
+## Sampling
 Prior to simulation, Teaser by default samples a number of small regions from the reference genome. For most use cases it is sufficient to rely on the default values for this process.
 
 Parameter       | Default          | Description
