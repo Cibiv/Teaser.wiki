@@ -6,22 +6,22 @@ A parameter set essentially consists of:
 * A list of parameters that should be varied
 * For each parameter, a list of values that should be tested
 
-##Adding existing Parameter Sets to Teaser
+## Adding existing Parameter Sets to Teaser
 Individual or collections of parameter sets should be stored in YAML files with names matching the pattern ``parameter_<name>.yaml``, ``<name>`` being a short descriptive name. In order to add a parameter set file to Teaser, simply copy the file into the ``setups`` directory.
 
-##Using Parameter Sets: Web Interface
+## Using Parameter Sets: Web Interface
 See [[Web Browser Interface]] for general information.
 
 To test individual parameter sets using the web interface, simply choose them from the dropdown list in the "Evaluation" step. The web interface must be restarted in order for newly added parameter sets to appear.
 
-##Using Parameter Sets: Command-Line
+## Using Parameter Sets: Command-Line
 See [[Command Line]] for general information.
 
 ``./teaser.py my_benchmark.yaml -lp`` will list the available parameter sets.
 
 ``./teaser.py my_benchmark.yaml -p bowtie2_presets,bowtie2_exhaustive`` will test Bowtie 2 using two parameter sets for the data sets defined in ``my_benchmark.yaml``.
 
-##Using Parameter Sets: In Benchmark Configuration
+## Using Parameter Sets: In Benchmark Configuration
 The parameter sets that should be tested can alternatively be chosen in the benchmark configuration, using the ``test_parameters`` field. For example, in case of the Bowtie 2 example parameter sets, add the following lines to your benchmark configuration file:
  
 ```
@@ -30,15 +30,15 @@ test_parameters:
   - bowtie2_exhaustive
 ```
 
-##Creating new Parameter Sets
+## Creating new Parameter Sets
 Parameter sets are defined as subsections of the ``parameters`` section in configuration files. Two ways of defining a parameter set exist.
 
-###Pre-defined combinations
+### Pre-defined combinations
 
 Here, you supply the different combinations as a simple flat list of strings which are directly added to the command line arguments of the mapper. We encourage users to share their personal parameter sets, which we will then make publicly available for others to download. In order for your parameter set to be automatically loaded, it should be named according to the ``parameter_x.yaml`` pattern and be placed in the `Teaser/setups` directory.
 
 ```
-#In this section, additional parameter sets are defined.
+# In this section, additional parameter sets are defined.
 parameters:
    bowtie2_presets: #Internal ID of the parameter set
       title: Presets #Displayed name of the parameter set
@@ -56,7 +56,7 @@ parameters:
         - "--very-sensitive-local"
 ```
 
-###Enumerating Combinations
+### Enumerating Combinations
 
 Here supply a set of values each, for a number of parameters. Teaser will then test the mappers on all possible combinations of these parameters. 
 
@@ -88,7 +88,7 @@ parameters:
 
 ```
 
-####Value Ranges
+#### Value Ranges
 
 Instead of supplying single numbers, a value range for each parameter can be defined in terms of `min`, `max` and `step`.
 
